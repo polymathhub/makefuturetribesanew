@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Review listing information and prepare an enquiry with Future Tribes.">
+  <title>Listing details | Future Tribes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="listing-details.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="wrap site-nav">
+    <a class="brand" href="../index.html" aria-label="Future Tribes home"><img src="../assets/future-tribes-logo-reference.png" alt="Future Tribes International Limited"></a>
+    <nav class="nav-links" aria-label="Main navigation"><a href="../about.html">About</a><a href="../index.html#services" aria-current="page">Expertise</a><a href="../projects.html">Projects</a><a href="../index.html#partners">Partners</a></nav>
+    <div class="nav-actions"><a href="../account.html?mode=login">Log in</a><a class="nav-cta" href="../account.html">Join the network </a><a class="enquiry-cart-link" href="enquiry-checkout.html">Enquiry <span data-enquiry-count hidden>0</span></a></div>
+  </div></header>
+  <main>
+    <section class="section listing-detail-section">
+      <div class="wrap">
+        <nav class="detail-breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><a href="real-estate.html">Marketplaces</a><span aria-hidden="true">/</span><span>Listing details</span></nav>
+        <section class="detail-gate" data-detail-gate hidden aria-labelledby="gate-heading">
+          <div class="detail-gate-image"><img data-gate-image src="" alt=""></div>
+          <div class="detail-gate-copy">
+            <p class="eyebrow eyebrow--dark">Members get the full picture</p>
+            <p class="detail-gate-category" data-gate-category></p>
+            <h1 id="gate-heading">Join Future Tribes to view listing details.</h1>
+            <p class="detail-gate-title" data-gate-title></p>
+            <p>Sign up or log in to review the full specifications, requirements and enquiry options for this listing.</p>
+            <div class="detail-actions"><a class="button button--orange" data-gate-signup href="../account.html">Create an account</a><a class="button button--light detail-login" data-gate-login href="../account.html?mode=login">Log in</a></div>
+            <a class="back-to-market" data-gate-return href="real-estate.html#listings">Back to listings</a>
+          </div>
+        </section>
+        <section class="detail-not-found" data-detail-missing hidden>
+          <p class="eyebrow eyebrow--dark">Listing not found</p>
+          <h1>We couldn't find that listing.</h1>
+          <p>Choose an item from a marketplace to view its information.</p>
+          <a class="button" href="real-estate.html#listings">Browse marketplaces</a>
+        </section>
+        <div data-listing-detail hidden>
+          <p class="developer-preview-note" data-developer-note>Developer preview: listing information is illustrative. Visitors on the live site must sign up or log in to view full details.</p>
+          <div class="detail-heading">
+            <div><p class="eyebrow eyebrow--dark" data-detail-category></p><h1 data-detail-title></h1><p class="detail-location" data-detail-location></p></div>
+            <a class="back-to-market" data-detail-marketplace href="#"> <span data-detail-marketplace-label>Back to marketplace</span></a>
+          </div>
+          <div class="detail-layout">
+            <div class="detail-main">
+              <figure class="detail-photo"><img data-detail-image src="" alt=""><figcaption>Illustrative marketplace image</figcaption></figure>
+              <section class="detail-panel"><p class="eyebrow eyebrow--dark">Overview</p><p class="detail-summary" data-detail-summary></p><p class="detail-description" data-detail-description></p></section>
+              <section class="detail-panel"><p class="eyebrow eyebrow--dark">Listing details</p><dl class="detail-specs" data-detail-specs></dl></section>
+              <section class="detail-panel"><p class="eyebrow eyebrow--dark">Highlights</p><ul class="detail-highlights" data-detail-highlights></ul></section>
+            </div>
+            <aside class="detail-sidebar">
+              <div class="detail-quote-card">
+                <p class="detail-price-label">Price / terms</p><strong>On enquiry</strong>
+                <p>Request the current quote, availability and any supporting documents before making a decision.</p>
+                <label class="detail-quantity" data-detail-quantity>Estimated quantity<input data-detail-quantity-input type="text" placeholder="e.g. 20 bags or 5 tonnes"></label>
+                <button class="button button--orange detail-add-button" type="button" data-add-to-enquiry>Add to enquiry</button>
+                <p class="detail-fineprint">This preview does not take payment or confirm a booking.</p>
+              </div>
+              <div class="detail-next-card"><h2>What to include</h2><p data-detail-requirements></p><ol><li>Add the listing to your enquiry</li><li>Share your requirements and contact details</li><li>Confirm availability and terms with the supplier</li></ol></div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-row"><span>© Future Tribes International Limited</span><a href="../index.html#services">All expertise </a></div></footer>
+</body>
+</html>

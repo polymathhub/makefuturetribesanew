@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Review marketplace listings and send a quote or viewing enquiry.">
+  <title>Enquiry checkout | Future Tribes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="listing-details.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="wrap site-nav">
+    <a class="brand" href="../index.html" aria-label="Future Tribes home"><img src="../assets/future-tribes-logo-reference.png" alt="Future Tribes International Limited"></a>
+    <nav class="nav-links" aria-label="Main navigation"><a href="../about.html">About</a><a href="../index.html#services" aria-current="page">Expertise</a><a href="../projects.html">Projects</a><a href="../index.html#partners">Partners</a></nav>
+    <div class="nav-actions"><a href="../account.html?mode=login">Log in</a><a class="nav-cta" href="../account.html">Join the network </a><a class="enquiry-cart-link" href="enquiry-checkout.html">Enquiry <span data-enquiry-count hidden>0</span></a></div>
+  </div></header>
+  <main class="section enquiry-checkout-page">
+    <div class="wrap" data-enquiry-checkout>
+      <p class="eyebrow eyebrow--dark">Marketplace enquiry</p>
+      <h1>Review your request.</h1>
+      <p class="checkout-intro">This is a quote-based checkout. No prices are displayed because listings are illustrative; payment and booking are not available in this preview.</p>
+      <dialog class="checkout-auth-dialog" data-checkout-auth-dialog aria-labelledby="checkout-auth-heading">
+        <div class="checkout-auth-card">
+          <p class="eyebrow eyebrow--dark">Marketplace account</p>
+          <h2 id="checkout-auth-heading">Join Future Tribes to continue.</h2>
+          <p class="checkout-auth-intro">Sign up or log in to review your enquiry and share your requirements.</p>
+          <div class="switcher checkout-auth-switcher" role="group" aria-label="Choose account action">
+            <button type="button" data-checkout-auth-mode="signup" aria-pressed="true">Create account</button>
+            <button type="button" data-checkout-auth-mode="login" aria-pressed="false">Log in</button>
+          </div>
+          <form class="checkout-auth-form" data-checkout-signup>
+            <label class="checkout-field">Full name<input name="name" autocomplete="name" required></label>
+            <label class="checkout-field">Work email<input name="email" type="email" autocomplete="email" required></label>
+            <label class="checkout-field">Create a password<input name="password" type="password" autocomplete="new-password" minlength="8" required></label>
+            <label class="checkout-field">I am here as
+              <select name="role" required>
+                <option value="">Choose one</option><option value="hirer">Hirer</option><option value="contractor">Contractor</option><option value="freelancer">Freelancer</option>
+              </select>
+            </label>
+            <button class="button button--orange checkout-auth-submit" type="submit">Continue to enquiry </button>
+          </form>
+          <form class="checkout-auth-form" data-checkout-login hidden>
+            <label class="checkout-field">Email address<input name="email" type="email" autocomplete="username" required></label>
+            <label class="checkout-field">Password<input name="password" type="password" autocomplete="current-password" required></label>
+            <button class="button button--orange checkout-auth-submit" type="submit">Log in and continue </button>
+          </form>
+          <p class="checkout-auth-note">Account creation and sign-in are not connected yet. In this local preview, continuing only opens the enquiry form; no account or order is created.</p>
+          <p class="checkout-auth-status" data-checkout-auth-status role="status" aria-live="polite"></p>
+          <p class="checkout-auth-browse">Not ready yet? <a href="equipment-hire.html#listings">Browse equipment</a> · <a href="real-estate.html#listings">properties</a> · <a href="building-materials.html#listings">materials</a></p>
+        </div>
+      </dialog>
+      <div class="checkout-layout">
+        <section class="checkout-items-panel" aria-labelledby="checkout-items-heading">
+          <div class="checkout-section-heading"><h2 id="checkout-items-heading">Your selected listings</h2><a href="real-estate.html#listings">Continue browsing</a></div>
+          <div class="checkout-items" data-checkout-items></div>
+          <div class="cart-empty" data-cart-empty hidden><h3>Your enquiry is empty.</h3><p>Explore a marketplace and add a listing to start a request.</p><div class="checkout-market-links"><a href="real-estate.html#listings">Properties</a><a href="equipment-hire.html#listings">Equipment</a><a href="building-materials.html#listings">Materials</a></div></div>
+          <div class="quote-summary"><span>Prices and terms</span><strong>To be confirmed by supplier</strong><p>No payment is due in this preview.</p></div>
+        </section>
+        <form class="enquiry-form" data-enquiry-form>
+          <p class="eyebrow eyebrow--dark">Enquiry details</p><h2>Tell us what you need.</h2>
+          <label class="checkout-field">Full name<input name="name" autocomplete="name" required></label>
+          <label class="checkout-field">Work email<input name="email" type="email" autocomplete="email" required></label>
+          <label class="checkout-field">Phone number<input name="phone" type="tel" autocomplete="tel" required></label>
+          <label class="checkout-field">Project or viewing location<input name="location" autocomplete="street-address" required></label>
+          <label class="checkout-field">When do you need it?<select name="timeframe" required><option value="">Choose a timeframe</option><option>As soon as possible</option><option>Within 2 weeks</option><option>Within 1 month</option><option>Flexible / planning ahead</option></select></label>
+          <label class="checkout-field">Requirements or questions<textarea name="notes" rows="4" placeholder="Add specifications, viewing preferences, quantities, access or delivery details"></textarea></label>
+          <button class="button button--orange checkout-submit" type="submit">Submit enquiry preview </button>
+          <p class="detail-fineprint">Submitting shows a local preview confirmation only. It does not send your details or notify a supplier.</p>
+          <p class="checkout-status" data-checkout-status role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-row"><span>© Future Tribes International Limited</span><a href="../index.html#services">All expertise </a></div></footer>
+</body>
+</html>

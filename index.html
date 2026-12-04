@@ -1,254 +1,36 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Future Tribes International Limited, marine services, construction, real estate development, building materials and related infrastructure services.">
-<title>Future Tribes International Limited</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{--navy:#0B2D4A;--navy2:#061D31;--orange:#FF7A00;--blue:#0EA5E9;--white:#fff;--ink:#10283d;--muted:#607184;--line:#dfe7ed;--soft:#f5f7f8}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:"DM Sans",sans-serif;background:#fff}a{text-decoration:none;color:inherit}.wrap{width:min(1180px,calc(100% - 48px));margin:auto}
-header{position:absolute;z-index:10;top:0;left:0;width:100%;color:#fff}.nav{height:92px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.18)}
-.brand{display:flex;align-items:center;gap:12px}.brand img{width:190px;height:auto;object-fit:contain}.brand strong{font-family:Manrope;font-size:18px;letter-spacing:.02em}.brand small{display:block;font-size:8px;letter-spacing:.28em;opacity:.8;margin-top:2px}.brand>div{display:none}
-.navlinks{display:flex;gap:32px;font-size:13px;font-weight:600}.navlinks a{opacity:.88}.navlinks a:hover{opacity:1;color:#fff}.navcta{border:1px solid rgba(255,255,255,.55);padding:12px 18px;border-radius:2px;font-size:12px;font-weight:700;letter-spacing:.05em}
-.hero{min-height:720px;color:#fff;position:relative;display:flex;align-items:center;overflow:hidden;background:#061b2d url("assets/hero-marine-construction.jpg") center/cover no-repeat}.hero-video{position:absolute;z-index:0;inset:0;width:100%;height:100%;object-fit:cover}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,24,40,.97) 0%,rgba(5,28,46,.84) 42%,rgba(5,25,40,.28) 78%,rgba(5,25,40,.15));}.hero .wrap{position:relative;z-index:1;width:min(1280px,calc(100% - 48px));margin-left:clamp(24px,6vw,96px);margin-right:24px;padding-top:65px}.eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#bcd0df;font-weight:700;margin-bottom:22px}.hero h1{font:800 clamp(44px,6vw,78px)/.98 Manrope;margin:0;max-width:900px;letter-spacing:-.045em;text-wrap:balance}.hero h1 span{color:var(--orange)}.hero p{max-width:650px;font-size:17px;line-height:1.7;color:#d6e1e9;margin:25px 0 32px}.buttons{display:flex;gap:12px;flex-wrap:wrap}.btn{padding:15px 22px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}.btn.primary{background:var(--orange);color:#fff}.btn.ghost{border:1px solid rgba(255,255,255,.45);color:#fff}.hero-meta{margin-top:68px;display:flex;gap:42px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#b9cad7}.hero-meta b{display:block;color:#fff;font:700 22px Manrope;letter-spacing:0;margin-bottom:4px}
-.section{padding:100px 0}.section-head{display:flex;justify-content:space-between;gap:40px;align-items:end;margin-bottom:46px}.kicker{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--orange);font-weight:800}.section h2{font:800 clamp(32px,4vw,52px)/1.05 Manrope;letter-spacing:-.04em;margin:10px 0 0;color:var(--navy)}.section-head p{max-width:440px;color:var(--muted);line-height:1.75;margin:0}
-.services{background:var(--soft)}.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.service{background:#fff;padding:30px;min-height:210px;transition:.25s}.service:hover{transform:translateY(-4px);box-shadow:0 16px 35px rgba(11,45,74,.09)}.num{font:700 12px Manrope;color:var(--orange)}.service h3{font:800 20px Manrope;color:var(--navy);margin:45px 0 12px}.service p{color:var(--muted);font-size:14px;line-height:1.6;margin:0}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}.about-media{position:relative;min-height:500px;background:url("assets/company-construction.jpg") center/cover}.about-media:after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(11,45,74,.08),rgba(11,45,74,.5))}.about-card{position:absolute;z-index:2;left:-35px;bottom:35px;background:var(--navy);color:#fff;padding:30px;width:245px}.about-card strong{font:800 36px Manrope;color:var(--orange)}.about-card span{display:block;font-size:11px;line-height:1.5;margin-top:4px;color:#d8e2e9}.about-copy p{color:var(--muted);line-height:1.8}.points{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:35px}.point{border-top:2px solid var(--orange);padding-top:14px}.point strong{font:700 15px Manrope;color:var(--navy)}.point span{display:block;color:var(--muted);font-size:12px;line-height:1.5;margin-top:5px}
-.sectors{background:var(--navy);color:#fff}.sectors h2{color:#fff}.sector-grid{display:grid;grid-template-columns:1.4fr .8fr .8fr;gap:14px}.sector{min-height:330px;position:relative;padding:28px;overflow:hidden;background:#153d5a}.sector:first-child{background:linear-gradient(0deg,rgba(5,27,44,.9),rgba(5,27,44,.25)),url("assets/hero-marine-construction.jpg") center/cover}.sector:nth-child(2){background:linear-gradient(0deg,rgba(5,27,44,.9),rgba(5,27,44,.3)),url("assets/applications.jpg") 68% center/cover}.sector:nth-child(3){background:linear-gradient(0deg,rgba(5,27,44,.92),rgba(5,27,44,.25)),url("assets/applications.jpg") 30% center/cover}.sector div{position:absolute;bottom:25px;left:28px;right:20px}.sector h3{font:800 24px Manrope;margin:0 0 8px}.sector p{margin:0;color:#d2dee7;font-size:13px;line-height:1.5}
-.process{background:#fff}.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}.step{padding:28px 20px 20px 0;border-right:1px solid var(--line)}.step:not(:first-child){padding-left:25px}.step:last-child{border:0}.step span{color:var(--orange);font:800 12px Manrope}.step h3{font:800 18px Manrope;color:var(--navy);margin:30px 0 10px}.step p{font-size:13px;color:var(--muted);line-height:1.6;margin:0}
-.cta{padding:0 0 100px}.cta-box{background:var(--navy);padding:65px 70px;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:30px;position:relative;overflow:hidden}.cta-box:after{content:"";position:absolute;right:-80px;bottom:-130px;width:400px;height:400px;border:70px solid rgba(14,165,233,.12);border-radius:50%}.cta-box h2{font:800 40px Manrope;margin:0 0 10px;position:relative;z-index:1}.cta-box p{margin:0;color:#c8d7e2;position:relative;z-index:1}.cta-box .btn{position:relative;z-index:1;white-space:nowrap}
-footer{background:#061b2d;color:#b8c9d5;padding:55px 0 25px}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;padding-bottom:45px}.footer-brand p{max-width:330px;font-size:13px;line-height:1.7}.footer h4{color:#fff;font:700 13px Manrope;text-transform:uppercase;letter-spacing:.08em;margin:0 0 18px}.footer a,.footer li{font-size:13px;line-height:2.1;color:#b8c9d5}.footer ul{list-style:none;padding:0;margin:0}.copyright{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-size:11px;display:flex;justify-content:space-between}.mobile{display:none}
-@media(max-width:900px){.navlinks{display:none}.mobile{display:block;color:#fff}.service-grid{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr;gap:45px}.about-media{min-height:380px}.about-card{left:20px}.sector-grid{grid-template-columns:1fr 1fr}.sector:first-child{grid-column:1/-1}.steps{grid-template-columns:1fr 1fr}.step:nth-child(2){border-right:0}.footer-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:600px){.wrap{width:min(100% - 32px,1180px)}.nav{height:75px}.brand img{width:118px}.navcta{display:block;padding:10px 11px;font-size:10px;letter-spacing:.04em;white-space:nowrap}.hero{min-height:720px}.hero .wrap{width:calc(100% - 32px);margin:0 16px;padding:105px 0 48px}.hero h1{font-size:clamp(40px,12vw,54px);line-height:1.02}.hero p{max-width:34rem;font-size:15px;line-height:1.6;margin:22px 0 28px}.buttons{display:grid;grid-template-columns:1fr;max-width:320px}.btn{text-align:center;width:100%}.hero-meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:45px;font-size:9px;line-height:1.35}.hero-meta b{font-size:20px}.section{padding:72px 0}.section-head{display:block}.section-head p{margin-top:20px}.service-grid,.sector-grid,.steps,.footer-grid{grid-template-columns:1fr}.sector:first-child{grid-column:auto}.step{border-right:0!important;border-bottom:1px solid var(--line);padding:25px 0!important}.cta-box{padding:45px 28px;display:block}.cta-box h2{font-size:32px}.cta-box .btn{display:inline-block;margin-top:25px}.copyright{display:block}.copyright span{display:block;margin-top:8px}}
-.about-media{background-image:url("assets/company-construction.jpg")}.about-card strong{display:block}.about-card strong img{display:block;width:150px;height:auto}.about-card span{margin-top:14px}.sector:first-child{background-image:linear-gradient(0deg,rgba(5,27,44,.9),rgba(5,27,44,.25)),url("assets/focus-marine.jpg")}.sector:nth-child(2){background-image:linear-gradient(0deg,rgba(5,27,44,.9),rgba(5,27,44,.3)),url("assets/focus-real-estate.jpg")}.sector:nth-child(3){background-image:linear-gradient(0deg,rgba(5,27,44,.92),rgba(5,27,44,.25)),url("assets/company-construction.jpg")}
-.locations{background:var(--soft)}.location-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.location{background:#fff;border:1px solid var(--line)}.location-copy{padding:24px 26px 20px}.location h3{font:800 24px Manrope;color:var(--navy);margin:0 0 6px}.location p{color:var(--muted);font-size:13px;margin:0}.location iframe{display:block;width:100%;height:280px;border:0;filter:saturate(.8)}
-@media(max-width:600px){.location-grid{grid-template-columns:1fr}.location iframe{height:240px}}
-.nav{position:relative}.menu-toggle{display:none;background:transparent;border:1px solid rgba(255,255,255,.55);color:#fff;width:42px;height:42px;padding:0;cursor:pointer}.menu-toggle span,.menu-toggle span:before,.menu-toggle span:after{display:block;width:17px;height:1px;background:currentColor;margin:auto;transition:transform .25s ease,opacity .25s ease}.menu-toggle span{position:relative}.menu-toggle span:before,.menu-toggle span:after{content:"";position:absolute;left:0}.menu-toggle span:before{top:-6px}.menu-toggle span:after{top:6px}.menu-toggle[aria-expanded="true"] span{background:transparent}.menu-toggle[aria-expanded="true"] span:before{transform:translateY(6px) rotate(45deg)}.menu-toggle[aria-expanded="true"] span:after{transform:translateY(-6px) rotate(-45deg)}
-.btn,.navcta,.service,.sector,.location,.point,.step{transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease,background-color .25s ease}.btn:hover,.navcta:hover{transform:translateY(-2px)}.btn:focus-visible,.navcta:focus-visible,.menu-toggle:focus-visible,.navlinks a:focus-visible{outline:2px solid var(--orange);outline-offset:4px}.service:hover,.location:hover{transform:translateY(-5px)}.sector:hover{transform:scale(1.015)}.point:hover{border-color:var(--blue)}.motion-item{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.motion-item.is-visible{opacity:1;transform:none}.hero .wrap{animation:hero-enter .8s ease both}@keyframes hero-enter{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-@media(max-width:900px){.menu-toggle{display:block;order:2;margin-left:auto;margin-right:10px}.navcta{order:3}.navlinks{position:absolute;top:calc(100% + 1px);left:0;right:0;display:flex;flex-direction:column;gap:0;padding:8px;background:rgba(6,29,49,.97);border:1px solid rgba(255,255,255,.16);box-shadow:0 18px 30px rgba(0,0,0,.18);opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-8px);transition:opacity .25s ease,transform .25s ease,visibility .25s ease}.navlinks.is-open{opacity:1;visibility:visible;pointer-events:auto;transform:none}.navlinks a{padding:14px 12px;border-bottom:1px solid rgba(255,255,255,.12)}.navlinks a:last-child{border-bottom:0}}
-@media(max-width:420px){.navcta{display:none}.menu-toggle{margin-right:0}.brand img{width:112px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero .wrap,.motion-item{animation:none;transition:none}.motion-item{opacity:1;transform:none}.btn,.navcta,.service,.sector,.location,.point,.step,.menu-toggle span,.menu-toggle span:before,.menu-toggle span:after{transition:none}}
-.leadership{background:#fff}.leadership-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.leader-card{background:var(--soft);overflow:hidden}.leader-card img{display:block;width:100%;height:290px;object-fit:cover;object-position:center 25%;filter:saturate(.82)}.leader-copy{padding:22px 24px 26px}.leader-copy h3{font:800 20px Manrope;color:var(--navy);margin:0 0 5px}.leader-copy p{color:var(--orange);font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin:0 0 12px}.leader-copy span{display:block;color:var(--muted);font-size:13px;line-height:1.6}.trust{background:var(--soft)}.trust-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:70px;align-items:start}.quote-list{display:grid;gap:14px}.quote-card{background:#fff;border-left:3px solid var(--orange);padding:25px 28px}.quote-card blockquote{font:600 18px/1.5 Manrope;color:var(--navy);margin:0 0 16px}.quote-card cite{font-style:normal;font-size:11px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}.partner-panel{border-top:1px solid var(--line);padding-top:18px}.partner-panel h3{font:800 20px Manrope;color:var(--navy);margin:0 0 18px}.partner-list{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}.partner-list span{min-height:76px;display:flex;align-items:center;border-bottom:1px solid var(--line);font:800 13px Manrope;letter-spacing:.08em;color:var(--navy2)}.partner-list span:nth-child(odd){border-right:1px solid var(--line);padding-right:18px}.partner-list span:nth-child(even){padding-left:18px}.partner-note{font-size:12px;line-height:1.6;color:var(--muted);margin-top:18px}
-@media(max-width:900px){.trust-grid{grid-template-columns:1fr;gap:55px}.leadership-grid{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:600px){.leadership-grid{grid-template-columns:1fr;gap:14px}.leader-card{display:grid;grid-template-columns:110px 1fr;align-items:stretch}.leader-card img{height:100%;min-height:150px}.leader-copy{padding:18px}.leader-copy h3{font-size:17px}.leader-copy span{font-size:12px}.trust-grid{gap:42px}.quote-card{padding:20px}.quote-card blockquote{font-size:16px}.partner-list span{min-height:64px;font-size:11px}}
-.navigator{background:#061d31;color:#fff;overflow:hidden}.navigator .section-head h2{color:#fff}.navigator .section-head p{color:#b9cad7}.navigator-shell{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:center}.navigator-controls{display:grid;gap:10px}.navigator-choice{border:1px solid rgba(255,255,255,.2);background:transparent;color:#d6e1e9;text-align:left;padding:17px 18px;cursor:pointer;font:700 12px Manrope;letter-spacing:.08em;text-transform:uppercase;transition:background-color .25s ease,border-color .25s ease,color .25s ease,transform .25s ease}.navigator-choice:hover,.navigator-choice.is-active{background:var(--orange);border-color:var(--orange);color:#fff;transform:translateX(8px)}.navigator-display{position:relative;min-height:390px;border:1px solid rgba(255,255,255,.18);background:radial-gradient(circle at center,rgba(14,165,233,.2),transparent 34%),linear-gradient(135deg,#0b2d4a,#061d31);display:flex;align-items:center;justify-content:center;overflow:hidden}.navigator-display:before,.navigator-display:after{content:"";position:absolute;border:1px solid rgba(14,165,233,.28);border-radius:50%;animation:orbit-pulse 4s ease-in-out infinite}.navigator-display:before{width:260px;height:260px}.navigator-display:after{width:430px;height:430px;animation-delay:1.2s}.navigator-core{position:relative;z-index:2;width:170px;height:170px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;padding:25px;background:var(--orange);box-shadow:0 0 0 12px rgba(255,122,0,.12),0 0 60px rgba(255,122,0,.32);font:800 18px/1.05 Manrope;text-transform:uppercase;animation:core-float 3.5s ease-in-out infinite}.navigator-point{position:absolute;z-index:3;width:12px;height:12px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 7px rgba(14,165,233,.14),0 0 25px rgba(14,165,233,.8);animation:point-blink 2s ease-in-out infinite}.navigator-point.one{top:20%;left:23%}.navigator-point.two{top:24%;right:19%;animation-delay:.5s}.navigator-point.three{bottom:19%;left:18%;animation-delay:1s}.navigator-point.four{bottom:16%;right:23%;animation-delay:1.5s}.navigator-detail{position:absolute;z-index:4;left:28px;right:28px;bottom:24px;display:flex;justify-content:space-between;align-items:end;gap:20px}.navigator-detail strong{display:block;font:800 27px Manrope;color:#fff;margin-bottom:5px}.navigator-detail span{display:block;max-width:390px;color:#c7d7e1;font-size:13px;line-height:1.5}.navigator-detail a{background:#fff;color:var(--navy);padding:13px 16px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}.navigator-detail a:hover{background:var(--orange);color:#fff}@keyframes orbit-pulse{0%,100%{transform:scale(.94);opacity:.45}50%{transform:scale(1.04);opacity:1}}@keyframes core-float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-9px) rotate(2deg)}}@keyframes point-blink{0%,100%{transform:scale(.8);opacity:.55}50%{transform:scale(1.35);opacity:1}}
-@media(max-width:900px){.navigator-shell{grid-template-columns:1fr;gap:34px}.navigator-display{min-height:370px}}
-@media(max-width:600px){.navigator-display{min-height:430px}.navigator-core{width:140px;height:140px;font-size:15px}.navigator-display:before{width:215px;height:215px}.navigator-display:after{width:340px;height:340px}.navigator-detail{display:block;left:18px;right:18px;bottom:18px}.navigator-detail strong{font-size:22px}.navigator-detail span{font-size:12px;margin-bottom:14px}.navigator-detail a{display:inline-block}.navigator-choice:hover,.navigator-choice.is-active{transform:none}}
-@media(prefers-reduced-motion:reduce){.navigator-display:before,.navigator-display:after,.navigator-core,.navigator-point{animation:none}}
-.journey{background:#061d31;color:#fff;overflow:hidden}.journey .section-head h2{color:#fff}.journey .section-head p{color:#b9cad7}.journey-track{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:20px 0 34px}.journey-track:before{content:"";position:absolute;left:8%;right:8%;top:23px;height:1px;background:rgba(255,255,255,.25)}.journey-step{position:relative;z-index:1;background:none;border:0;color:#b9cad7;text-align:left;padding:0 12px 0 0;cursor:pointer}.journey-step span{display:flex;align-items:center;justify-content:center;width:47px;height:47px;border:1px solid rgba(255,255,255,.35);background:#061d31;color:#fff;font:800 13px Manrope;margin-bottom:15px;transition:.3s ease}.journey-step strong{display:block;color:#fff;font:800 18px Manrope;margin-bottom:5px}.journey-step small{font-size:12px}.journey-step:hover span,.journey-step.is-active span{background:var(--orange);border-color:var(--orange);transform:rotate(45deg)}.journey-panel{position:relative;min-height:255px;padding:48px;border:1px solid rgba(255,255,255,.2);background:linear-gradient(115deg,rgba(14,165,233,.16),rgba(6,29,49,.92) 54%),url("assets/hero-marine-construction.jpg") center/cover;display:flex;align-items:end;justify-content:space-between;gap:35px;overflow:hidden}.journey-panel:after{content:"";position:absolute;width:280px;height:280px;right:12%;top:-160px;border:1px solid rgba(255,255,255,.25);border-radius:50%;box-shadow:0 0 0 30px rgba(255,255,255,.03);animation:journey-orbit 8s linear infinite}.journey-panel h3{position:relative;z-index:2;font:800 clamp(25px,3vw,38px)/1.05 Manrope;margin:12px 0;color:#fff}.journey-panel p{position:relative;z-index:2;color:#d6e1e9;line-height:1.65;margin:0;max-width:620px}.journey-panel .btn{position:relative;z-index:2;white-space:nowrap}.journey-signal{position:absolute;right:8%;top:20%;width:32%;height:60%;background:radial-gradient(circle,rgba(14,165,233,.7) 0 2px,transparent 3px) 0 0/42px 42px;opacity:.35;animation:signal-drift 4s ease-in-out infinite}@keyframes journey-orbit{to{transform:rotate(360deg)}}@keyframes signal-drift{50%{transform:translate(18px,-22px);opacity:.6}}.navigator{display:none}
-@media(max-width:900px){.journey-panel{display:block}.journey-panel .btn{display:inline-block;margin-top:24px}}
-@media(max-width:600px){.journey-track{grid-template-columns:1fr 1fr;gap:24px 12px}.journey-track:before{left:23px;right:23px;top:23px}.journey-step strong{font-size:16px}.journey-step small{font-size:11px}.journey-panel{min-height:360px;padding:28px 22px}.journey-signal{width:70%;height:48%;top:auto;bottom:0}.journey-panel:after{right:-40px;top:auto;bottom:-130px}}
-@media(prefers-reduced-motion:reduce){.journey-panel:after,.journey-signal{animation:none}.journey-step span{transition:none}}
-.trust{padding:120px 0}.trust-grid{grid-template-columns:minmax(0,1.05fr) minmax(300px,.75fr);gap:100px;align-items:center}.trust-grid>div:first-child h2{margin:12px 0 30px}.quote-list{gap:22px}.quote-card{padding:32px 36px}.quote-card blockquote{font-size:19px;line-height:1.55}.partner-panel{padding:30px 0 0;border-top:2px solid var(--orange)}.partner-panel h3{margin-bottom:24px}.partner-list span{min-height:88px}.partner-note{max-width:330px;margin-top:24px}@media(max-width:900px){.trust{padding:90px 0}.trust-grid{gap:70px}}@media(max-width:600px){.trust{padding:72px 0}.trust-grid{gap:52px}.trust-grid>div:first-child h2{margin-bottom:24px}.quote-card{padding:24px}.quote-card blockquote{font-size:17px}.partner-list span{min-height:72px}}
-.trust-grid{grid-template-columns:1fr}.trust-grid .partner-panel{max-width:900px}.trust-grid .partner-note{max-width:620px}.journey-brand{position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;gap:24px}.journey-brand img{display:block;width:min(270px,62vw);height:auto;filter:drop-shadow(0 12px 20px rgba(0,0,0,.28))}.journey-brand .btn{background:var(--orange);color:#fff}.journey-brand .btn:hover{background:#ff9638}
-.navlinks a,.footer a,.journey-step{position:relative}.navlinks a:after,.footer a:after,.journey-step:after{content:"";position:absolute;left:0;bottom:-5px;width:100%;height:2px;background:currentColor;transform:scaleX(0);transform-origin:right center;transition:transform .3s ease}.navlinks a:hover:after,.navlinks a:focus-visible:after,.footer a:hover:after,.footer a:focus-visible:after,.journey-step:hover:after,.journey-step:focus-visible:after{transform:scaleX(1);transform-origin:left center}.journey-step:after{bottom:-7px;width:calc(100% - 12px)}
-@media(prefers-reduced-motion:reduce){.navlinks a:after,.footer a:after,.journey-step:after{transition:none}}
-</style>
-</head>
-<body>
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="#top">
-      <img src="assets/future-tribes-header-logo.png" alt="Future Tribes International Limited logo">
-      <div><strong>FUTURE TRIBES</strong><small>INTERNATIONAL LIMITED</small></div>
-    </a>
-    <nav class="navlinks" id="primary-nav">
-      <a href="#about">Company</a><a href="#services">Services</a><a href="#journey">Capabilities</a><a href="#sectors">Sectors</a><a href="#leadership">Leadership</a><a href="#contact">Contact</a>
-    </nav>
-    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span></button>
-    <a class="navcta" href="#contact">Start a conversation with us </a>
-  </div>
-</header>
-
-<main id="top">
-<section class="hero">
-  <video class="hero-video" autoplay muted playsinline preload="auto" poster="assets/hero-marine-construction.jpg" aria-hidden="true">
-    <source src="assets/mixkit-aerial-shot-of-a-river-near-a-large-metropolis-43604-hd-ready.mp4" type="video/mp4">
-  </video>
-  <div class="wrap">
-    <div class="eyebrow">Marine • Construction • Real Estate • Materials</div>
-    <h1>Building today.<br><span>Sustaining tomorrow.</span></h1>
-    <p>Future Tribes International Limited delivers practical infrastructure across land and water, from dredging and reclamation to shoreline development, real estate and building materials.</p>
-    <div class="buttons"><a class="btn primary" href="#services">Explore our services</a><a class="btn ghost" href="#contact">Talk to our team</a></div>
-    <div class="hero-meta"><div><b>01</b>Marine works</div><div><b>02</b>Development</div><div><b>03</b>Infrastructure</div></div>
-  </div>
-</section>
-
-<section class="section services" id="services">
- <div class="wrap">
-  <div class="section-head"><div><div class="kicker">What we do</div><h2>Built for complex work.</h2></div><p>One company, multiple capabilities, coordinated with the discipline required for demanding construction and marine environments.</p></div>
-  <div class="service-grid">
-   <article class="service"><span class="num">01</span><h3>Dredging</h3><p>Marine excavation and channel works designed to improve access, depth and usable waterways.</p></article>
-   <article class="service"><span class="num">02</span><h3>Reclamation</h3><p>Creating new usable land through controlled marine and earthworks solutions.</p></article>
-   <article class="service"><span class="num">03</span><h3>Shoreline Development</h3><p>Practical coastal interventions that strengthen edges, access and long-term resilience.</p></article>
-   <article class="service"><span class="num">04</span><h3>Real Estate</h3><p>Development and management focused on useful, durable and commercially sound spaces.</p></article>
-   <article class="service"><span class="num">05</span><h3>Building Materials</h3><p>Materials and supply support for projects where consistency, quality and timing matter.</p></article>
-   <article class="service"><span class="num">06</span><h3>Construction</h3><p>Structured delivery across building and infrastructure works from ground preparation onward.</p></article>
-   <article class="service"><span class="num">07</span><h3>Property Management</h3><p>Ongoing management services that protect asset value and support better occupancy.</p></article>
-   <article class="service"><span class="num">08</span><h3>Other Services we offer</h3><p>Flexible technical and project support shaped around the needs of each client.</p></article>
-  </div>
- </div>
-</section>
-
-<section class="section journey" id="journey">
- <div class="wrap">
-  <div class="section-head"><div><div class="kicker">From site to outcome</div><h2>One clear path<br>through complex work.</h2></div><p>Every strong project moves through a sequence of decisions. We bring the right people, information and control to each stage.</p></div>
-  <div class="journey-track" role="tablist" aria-label="Project journey stages">
-   <button class="journey-step is-active" type="button" role="tab" aria-selected="true" data-stage="survey"><span>01</span><strong>Survey</strong><small>Read the site</small></button>
-   <button class="journey-step" type="button" role="tab" aria-selected="false" data-stage="design"><span>02</span><strong>Design</strong><small>Shape the solution</small></button>
-   <button class="journey-step" type="button" role="tab" aria-selected="false" data-stage="build"><span>03</span><strong>Build</strong><small>Deliver with control</small></button>
-   <button class="journey-step" type="button" role="tab" aria-selected="false" data-stage="sustain"><span>04</span><strong>Sustain</strong><small>Protect the outcome</small></button>
-  </div>
- </div>
-</section>
-
-<section class="section" id="about">
- <div class="wrap about">
-  <div class="about-media"><div class="about-card"><strong><img src="assets/future-tribes-header-logo.png" alt="Future Tribes International Limited logo"></strong><span>Engineering the future of our coasts, communities and built environment.</span></div></div>
-  <div class="about-copy"><div class="kicker">The company</div><h2>The inter sectioning of land, water and development.</h2><p>Future Tribes is positioned as a multi-disciplinary company with a clear focus: turning difficult sites and ambitious ideas into practical, lasting outcomes.</p><p>Our identity brings architecture and marine movement together because the work does too. We build, shape, connect and manage environments that people depend on.</p>
-   <div class="points"><div class="point"><strong>Engineering mindset</strong><span>Structured thinking from planning through delivery.</span></div><div class="point"><strong>Commercial awareness</strong><span>Solutions designed around value, use and longevity.</span></div><div class="point"><strong>Marine capability</strong><span>Experience-led thinking for water and shoreline environments.</span></div><div class="point"><strong>Built to last</strong><span>A practical standard for materials, construction and assets.</span></div></div>
-  </div>
- </div>
-</section>
-
-<section class="section sectors" id="sectors">
- <div class="wrap">
-  <div class="section-head"><div><div class="kicker">Our focus</div><h2>Three environments.<br>One direction.</h2></div><p>From open water to developing communities, our capabilities are connected by the same commitment to useful infrastructure.</p></div>
-  <div class="sector-grid">
-   <article class="sector"><div><h3>Marine & Coastal</h3><p>Dredging, reclamation and shoreline development.</p></div></article>
-   <article class="sector"><div><h3>Real Estate</h3><p>Development and management of valuable spaces.</p></div></article>
-   <article class="sector"><div><h3>Construction</h3><p>Buildings, infrastructure and materials.</p></div></article>
-  </div>
- </div>
-</section>
-
-<section class="section process">
- <div class="wrap">
-  <div class="section-head"><div><div class="kicker">How we work</div><h2>Clear process.<br>Serious delivery.</h2></div><p>Good project work starts with clarity. We keep the process direct so decisions are made early and execution stays focused.</p></div>
-  <div class="steps">
-   <div class="step"><span>01 / DISCOVER</span><h3>Understand the site</h3><p>Scope, conditions, objectives, constraints and commercial priorities.</p></div>
-   <div class="step"><span>02 / PLAN</span><h3>Shape the solution</h3><p>Develop a practical route from concept to procurement and execution.</p></div>
-   <div class="step"><span>03 / DELIVER</span><h3>Build with control</h3><p>Coordinate people, materials and technical requirements around the programme.</p></div>
-   <div class="step"><span>04 / SUSTAIN</span><h3>Protect the outcome</h3><p>Consider durability, management and the long-term value of what is delivered.</p></div>
-  </div>
- </div>
-</section>
-
-<section class="section locations" id="locations">
- <div class="wrap">
-  <div class="section-head"><div><div class="kicker">Where we are</div><h2>London and Lagos.</h2></div><p>Connecting international perspective with practical work across the places our clients and projects call home.</p></div>
-  <div class="location-grid">
-   <article class="location"><div class="location-copy"><h3>London</h3><p>United Kingdom</p></div><iframe title="Future Tribes location in London" src="https://www.google.com/maps?q=London%2C%20United%20Kingdom&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></article>
-   <article class="location"><div class="location-copy"><h3>Lagos</h3><p>Nigeria</p></div><iframe title="Future Tribes location in Lagos" src="https://www.google.com/maps?q=Lagos%2C%20Nigeria&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></article>
-  </div>
- </div>
-</section>
-
-<section class="section leadership" id="leadership">
- <div class="wrap">
-  <div class="section-head"><div><div class="kicker">The people behind the work</div><h2>Leadership with<br>grounded experience.</h2></div><p>Project confidence comes from clear ownership. Our leadership structure brings technical, commercial and operational thinking to every brief.</p></div>
-  <div class="leadership-grid">
-   <article class="leader-card motion-item"><img src="assets/leader-operations.jpg" alt="Operations leader in a professional setting" loading="lazy"><div class="leader-copy"><h3>Operations Director</h3><p>Delivery and field operations</p><span>Coordinates people, programme and practical execution across complex sites.</span></div></article>
-   <article class="leader-card motion-item"><img src="assets/leader-projects.jpg" alt="Projects leader in a professional setting" loading="lazy"><div class="leader-copy"><h3>Projects Director</h3><p>Engineering and delivery</p><span>Connects technical planning with durable outcomes across land and water.</span></div></article>
-   <article class="leader-card motion-item"><img src="assets/leader-commercial.jpg" alt="Commercial leader in a professional setting" loading="lazy"><div class="leader-copy"><h3>Commercial Director</h3><p>Partnerships and growth</p><span>Builds practical relationships that keep scope, value and ambition aligned.</span></div></article>
-  </div>
- </div>
-</section>
-
-<section class="section trust" id="partners">
- <div class="wrap trust-grid">
-  <div class="partner-panel">
-   <div class="kicker">Working relationships</div><h2>Built with the right<br>capabilities around the table.</h2>
-   <p class="partner-note">Future Tribes brings together the technical, delivery and supply capabilities required to move complex work forward.</p>
-   <div class="partner-list"><span>MARINE WORKS</span><span>SITE DEVELOPMENT</span><span>MATERIALS SUPPLY</span><span>PROPERTY DELIVERY</span></div>
-  </div>
- </div>
-</section>
-
-<section class="cta" id="contact">
- <div class="wrap"><div class="cta-box"><div><h2>Have a project in mind?</h2><p>Tell us what you are building, developing or changing.</p></div><a class="btn primary" href="mailto:ft2020inc@gmail.com">Contact Future Tribes</a></div></div>
-</section>
-</main>
-
-<footer>
- <div class="wrap footer-grid">
-  <div class="footer-brand"><div class="brand"><img src="assets/future-tribes-header-logo.png" alt="Future Tribes International Limited logo"><div><strong>FUTURE TRIBES</strong><small>INTERNATIONAL LIMITED</small></div></div><p>Building today. Sustaining tomorrow. Marine services, construction, real estate, materials and related infrastructure solutions.</p></div>
-  <div><h4>Services</h4><ul><li><a href="#services">Dredging</a></li><li><a href="#services">Reclamation</a></li><li><a href="#services">Shoreline Development</a></li><li><a href="#services">Real Estate</a></li></ul></div>
-  <div><h4>Company</h4><ul><li><a href="#about">About</a></li><li><a href="#sectors">Sectors</a></li><li><a href="#leadership">Leadership</a></li><li><a href="#contact">Contact</a></li></ul></div>
-  <div><h4>Connect</h4><ul><li><a href="mailto:ft2020inc@gmail.com">ft2020inc@gmail.com</a></li><li>Lagos</li><li>London</li></ul></div>
- </div>
- <div class="wrap copyright"><span>© 2026 Future Tribes International Limited</span><span>Building Today • Sustaining Tomorrow</span></div>
-</footer>
-<script>
-const menuToggle = document.querySelector('.menu-toggle');
-const primaryNav = document.querySelector('#primary-nav');
-
-const closeMobileNav = () => {
-  menuToggle.setAttribute('aria-expanded', 'false');
-  menuToggle.setAttribute('aria-label', 'Open navigation');
-  primaryNav.classList.remove('is-open');
-};
-
-menuToggle.addEventListener('click', () => {
-  const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
-  menuToggle.setAttribute('aria-expanded', String(!isOpen));
-  menuToggle.setAttribute('aria-label', isOpen ? 'Open navigation' : 'Close navigation');
-  primaryNav.classList.toggle('is-open', !isOpen);
-});
-
-primaryNav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMobileNav));
-document.addEventListener('keydown', event => {
-  if (event.key === 'Escape') closeMobileNav();
-});
-document.addEventListener('click', event => {
-  if (!event.target.closest('.nav')) closeMobileNav();
-});
-
-const motionItems = document.querySelectorAll('.section-head, .service, .about-media, .about-copy, .sector, .step, .location, .leader-card, .quote-card, .partner-panel, .cta-box');
-motionItems.forEach(item => item.classList.add('motion-item'));
-
-if ('IntersectionObserver' in window) {
-  const revealObserver = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible');
-        revealObserver.unobserve(entry.target);
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Future Tribes International Limited delivers marine, construction and development projects from concept through to completion."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      .initial-loading {
+        display: grid;
+        min-height: 100vh;
+        place-items: center;
+        background: #f7f9fa;
+        color: #10283d;
+        font: 600 1rem/1.5 system-ui, sans-serif;
       }
-    });
-  }, {threshold: 0.12});
-  motionItems.forEach(item => revealObserver.observe(item));
-} else {
-  motionItems.forEach(item => item.classList.add('is-visible'));
-}
-
-const heroVideo = document.querySelector('.hero-video');
-const heroVideos = [
-  'assets/mixkit-aerial-shot-of-a-river-near-a-large-metropolis-43604-hd-ready.mp4',
-  'assets/mixkit-architect-talking-to-businessmen-4648-hd-ready.mp4',
-  'assets/mixkit-building-construction-time-lapse-9686-hd-ready (1).mp4'
-];
-let heroVideoIndex = 0;
-
-const playHeroVideo = () => heroVideo.play().catch(() => {});
-
-heroVideo.addEventListener('canplay', playHeroVideo, {once: true});
-heroVideo.addEventListener('error', () => {
-  heroVideoIndex = (heroVideoIndex + 1) % heroVideos.length;
-  heroVideo.src = heroVideos[heroVideoIndex];
-  heroVideo.load();
-  playHeroVideo();
-});
-heroVideo.addEventListener('ended', () => {
-  heroVideoIndex = (heroVideoIndex + 1) % heroVideos.length;
-  heroVideo.src = heroVideos[heroVideoIndex];
-  heroVideo.load();
-  heroVideo.play().catch(() => {});
-});
-playHeroVideo();
-</script>
-</body>
+    </style>
+    <title>Future Tribes International Limited</title>
+  </head>
+  <body>
+    <div id="root">
+      <div class="initial-loading" role="status" aria-live="polite">
+        Loading Future Tribes…
+      </div>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>

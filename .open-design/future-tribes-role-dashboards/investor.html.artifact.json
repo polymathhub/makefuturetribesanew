@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "kind": "html",
+  "title": "Investor Dashboard",
+  "entry": ".open-design/future-tribes-role-dashboards/investor.html",
+  "renderer": "html",
+  "status": "complete",
+  "exports": [
+    "html",
+    "standalone",
+    "site",
+    "png",
+    "jpeg",
+    "pdf"
+  ],
+  "createdAt": "2026-12-01T17:34:47.081Z",
+  "updatedAt": "2026-12-01T17:34:47.081Z",
+  "sourceSkillId": "od:prototype:dashboard",
+  "designSystemId": "user:future-tribes",
+  "collectionId": "future-tribes-role-dashboards",
+  "collectionName": "Future Tribes Role Dashboards",
+  "screenRole": "investor",
+  "screenIndex": 0,
+  "metadata": {
+    "brief": {
+      "text": "Investor role dashboard, aligned to the attached reference and the Future Tribes design system.",
+      "answers": {
+        "task": "A whole flow (several linked screens)",
+        "platform": "Web app",
+        "density": "Medium"
+      },
+      "assumptions": [
+        "Users land on the dashboard for their saved role after login.",
+        "Use the reference's dark icon rail, light workspace, pastel cards, and chart-plus-list layout.",
+        "Use Future Tribes navy, orange, and Bricolage Grotesque with restrained pastel accents.",
+        "Illustrative dashboard figures only; no live account data."
+      ]
+    },
+    "flow": {
+      "plan": {
+        "screens": [
+          {
+            "id": "investor",
+            "title": "Investor Dashboard",
+            "role": "Track portfolio value, active projects and investment opportunities."
+          },
+          {
+            "id": "freelancer",
+            "title": "Freelancer Dashboard",
+            "role": "Find suitable work, track active contracts and monitor earnings."
+          },
+          {
+            "id": "hirer",
+            "title": "Hirer Dashboard",
+            "role": "Post requirements, manage projects and review freelancer proposals."
+          }
+        ],
+        "links": [
+          {
+            "from": "investor",
+            "trigger": "Preview the freelancer dashboard",
+            "to": "freelancer"
+          },
+          {
+            "from": "investor",
+            "trigger": "Preview the hirer dashboard",
+            "to": "hirer"
+          },
+          {
+            "from": "freelancer",
+            "trigger": "Preview the investor dashboard",
+            "to": "investor"
+          },
+          {
+            "from": "freelancer",
+            "trigger": "Preview the hirer dashboard",
+            "to": "hirer"
+          },
+          {
+            "from": "hirer",
+            "trigger": "Preview the investor dashboard",
+            "to": "investor"
+          },
+          {
+            "from": "hirer",
+            "trigger": "Preview the freelancer dashboard",
+            "to": "freelancer"
+          }
+        ],
+        "tasks": [
+          {
+            "name": "Preview another role dashboard",
+            "start": "investor",
+            "end": "freelancer",
+            "maxSteps": 1
+          }
+        ]
+      },
+      "screenId": "investor"
+    }
+  }
+}

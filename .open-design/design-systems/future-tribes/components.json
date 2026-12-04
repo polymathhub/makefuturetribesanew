@@ -1,0 +1,26 @@
+{
+  "source": "app",
+  "root": ".",
+  "frameworks": ["React", "Vite"],
+  "styling": [],
+  "components": [
+    { "name": "PageLayout", "file": "src/components/SiteLayout.jsx", "variants": {}, "props": [], "imports": 2 },
+    { "name": "PageRoute", "file": "src/components/PageRoute.jsx", "variants": {}, "props": [], "imports": 1 },
+    { "name": "SiteFooter", "file": "src/components/SiteLayout.jsx", "variants": {}, "props": [], "imports": 1 },
+    { "name": "SiteHeader", "file": "src/components/SiteLayout.jsx", "variants": {}, "props": [], "imports": 1 },
+    { "name": "ExpertiseNav", "file": "src/components/SiteLayout.jsx", "variants": {}, "props": [], "imports": 0 }
+  ],
+  "tokens": [
+    { "name": "--orange", "value": "#f47c20", "source": "src/styles/expertise.css:4", "kind": "color" },
+    { "name": "--ink", "value": "#111315", "source": "src/styles/expertise.css:5", "kind": "color" },
+    { "name": "--navy", "value": "#0b2d4a", "source": "src/styles/expertise.css:6", "kind": "color" },
+    { "name": "--muted", "value": "#58636b", "source": "src/styles/expertise.css:7", "kind": "color" },
+    { "name": "--line", "value": "#e3e7e8", "source": "src/styles/expertise.css:8", "kind": "color" },
+    { "name": "--paper", "value": "#f5f5f5", "source": "src/styles/expertise.css:9", "kind": "color" },
+    { "name": "--navy-deep", "value": "#061d31", "source": "src/styles/account.css:2", "kind": "color" },
+    { "name": "--page", "value": "#fff", "source": "src/styles/home.css:2", "kind": "color" },
+    { "name": "--blue", "value": "#0EA5E9", "source": "src/styles/home.css:2", "kind": "color" },
+    { "name": "--card-dark", "value": "#0a2238", "source": "src/styles/home.css:2", "kind": "color" },
+    { "name": "--heading", "value": "#0d2033", "source": "src/styles/home.css:2", "kind": "color" }
+  ]
+}

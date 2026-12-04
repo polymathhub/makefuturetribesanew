@@ -1,0 +1,8 @@
+
+export default function HowItWorksHiringConfirmScopePage() {
+  return (
+    <>
+      <main> <section className="page-hero"><div className="wrap"><p className="eyebrow">For hiring · Step 3</p><h1>Confirm scope and contract.</h1><p className="intro">Before work starts, make sure everyone has the same understanding of what will be delivered, when it will happen and how the work will be managed.</p></div></section> <section className="detail-section"><div className="wrap content-grid"><div className="steps"> <article className="step"><span className="step-number">01</span><div><h2>Write down the scope</h2><p>Set out deliverables, equipment or roles, site access, responsibilities, exclusions and how changes will be handled.</p></div></article> <article className="step"><span className="step-number">02</span><div><h2>Align schedule, safety and terms</h2><p>Confirm start dates, milestones, working hours, relevant safety requirements, price, payment timing and other agreed conditions.</p></div></article> <article className="step"><span className="step-number">03</span><div><h2>Document the agreement</h2><p>Ensure the final contract or written confirmation reflects what both sides agreed, and identify the contacts for day-to-day coordination.</p></div></article> </div><aside className="side-promo"><div className="side-card"><h2>Clear terms build confidence</h2><p>For complex work, have the appropriate commercial and legal review completed before committing or mobilising resources.</p></div><a className="cta" href="mailto:ft2020inc@gmail.com?subject=Confirming%20a%20project%20scope">Discuss your next step </a></aside></div></section> </main>
+    </>
+  );
+}

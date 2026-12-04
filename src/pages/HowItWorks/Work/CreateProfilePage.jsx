@@ -1,0 +1,8 @@
+
+export default function HowItWorksWorkCreateProfilePage() {
+  return (
+    <>
+      <main> <section className="page-hero"><div className="wrap"><p className="eyebrow">For finding work · Step 1</p><h1>Show what you offer.</h1><p className="intro">Help potential clients understand the value you bring. This can be a machine available for hire, a freelance skill, or a contracting team ready for project work.</p></div></section> <section className="detail-section"><div className="wrap content-grid"><div className="steps"> <article className="step"><span className="step-number">01</span><div><h2>Describe your capability</h2><p>Explain the service, trade, specialist skill or equipment you provide, including the kinds of work it is suited to.</p></div></article> <article className="step"><span className="step-number">02</span><div><h2>Add practical details</h2><p>Share your service area, availability, capacity, relevant experience, qualifications and any operating requirements.</p></div></article> <article className="step"><span className="step-number">03</span><div><h2>Make your offer easy to assess</h2><p>Use clear descriptions and, where appropriate, photos, examples of previous work, equipment specifications or references.</p></div></article> </div><aside className="side-promo"><div className="side-card"><h2>Put your work in context</h2><p>Accurate information makes it easier to find work that fits your skills, equipment and availability.</p></div><a className="cta" href="mailto:ft2020inc@gmail.com?subject=Provider%20profile%20enquiry">Introduce your services </a></aside></div></section> </main>
+    </>
+  );
+}

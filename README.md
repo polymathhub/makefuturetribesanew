@@ -1,57 +1,35 @@
-```md
-# Hi, I'm Peter (Polymath)
+# Future Tribes International
 
-I enjoy building software that solves real problems. Most of my work revolves around backend development, cloud infrastructure, and turning ideas into products that people can actually use. I'm always exploring new technologies and challenging myself to build better systems.
+Website for Future Tribes International Limited, built with React and Vite.
 
-- I'm **@polymathhub**
-- I'm interested in backend engineering, AI, cloud computing, HealthTech, DevOps, and open source.
-- I'm currently learning more about distributed systems, machine learning, and building scalable applications.
-- I'm looking to collaborate on projects that have real-world impact, especially in healthcare, education, and developer tools.
-- You can reach me through my portfolio: **https://portfolioolaitan.netlify.app**
-- Pronouns: **He/Him**
-- Fun fact: I probably spend more time debugging than sleeping, and I genuinely enjoy figuring out why things break.
+## Run locally
 
-## Tech I work with
+Requires Node.js.
 
-**Languages**
-- TypeScript
-- JavaScript
-- Python
-- SQL
-
-**Backend**
-- NestJS
-- FastAPI
-- Node.js
-- Express
-
-**Frontend**
-- React
-- Next.js
-- Tailwind CSS
-
-**Databases**
-- PostgreSQL
-- MySQL
-- Firebase
-- Supabase
-
-**DevOps & Cloud**
-- Docker
-- GitHub Actions
-- Linux
-- Nginx
-- Railway
-- Vercel
-- Plesk
-
-## A few things I'm building
-
-- Backend APIs
-- AI-powered applications
-- Healthcare technology
-- Cloud-native systems
-- Open source projects
-
-> *Still learning. Still building. Always curious.*
+```sh
+npm install
+npm run dev
 ```
+
+Create and preview a production build:
+
+```sh
+npm run build
+npm run preview
+```
+
+## Project structure
+
+- `src/pages/` contains the page components.
+- `src/routes.js` maps site paths to pages.
+- `src/components/` contains shared layouts and wrappers.
+- `src/styles/` contains page and feature styles.
+- `assets/` contains the site's images and video.
+
+## Notes
+
+- Contact email and phone details are placeholders.
+- Account and marketplace experiences are front-end previews, not live services.
+- Marketplace listings are illustrative and do not represent verified availability.
+- Listing and checkout previews use a local development access bypass; this is not secure access control.
+- Checkout requests quotes only; it does not take payments or contact suppliers.

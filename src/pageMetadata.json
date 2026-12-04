@@ -1,0 +1,118 @@
+{
+  "/about": {
+    "title": "About the Company | Future Tribes",
+    "description": "Learn about Future Tribes International Limited and its approach to marine, construction and development projects."
+  },
+  "/account": {
+    "title": "Log in or join | Future Tribes",
+    "description": "Join Future Tribes as an investor, freelancer or hirer, or log in to your account."
+  },
+  "/dashboard/freelancer": {
+    "title": "Freelancer Dashboard | Future Tribes",
+    "description": "Plan your freelance work, strengthen your profile and explore project opportunities."
+  },
+  "/freelancer/earnings": {
+    "title": "Earnings & Payouts | Future Tribes",
+    "description": "Review earnings and payout information when payment services are available."
+  },
+  "/dashboard/hirer": {
+    "title": "Hirer Dashboard | Future Tribes",
+    "description": "Review illustrative project requirements, responses and delivery activity."
+  },
+  "/dashboard/investor": {
+    "title": "Investor Dashboard | Future Tribes",
+    "description": "Review an illustrative investment portfolio and project activity."
+  },
+  "/profile": {
+    "title": "Freelancer Profile | Future Tribes",
+    "description": "Manage the profile information hirers use to review your freelance experience."
+  },
+  "/requirements/new": {
+    "title": "Post a Requirement | Future Tribes",
+    "description": "Create a project brief for freelancers and providers in the Future Tribes network."
+  },
+  "/freelancer/proposals": {
+    "title": "My Proposals | Future Tribes",
+    "description": "Review your sample proposals or prepare a response to a project brief."
+  },
+  "/hirer/proposals": {
+    "title": "Review Proposals | Future Tribes",
+    "description": "Review sample freelancer proposals for your project requirements."
+  },
+  "/expertise/building-materials": {
+    "title": "Building Materials Marketplace | Future Tribes",
+    "description": "Browse sample building materials and connect with suppliers for project requirements."
+  },
+  "/expertise/construction": {
+    "title": "Construction | Future Tribes",
+    "description": "Construction planning and delivery support for buildings, infrastructure and site works."
+  },
+  "/expertise/engineering": {
+    "title": "Engineering | Future Tribes",
+    "description": "Engineering expertise for project assessment, technical planning and delivery coordination."
+  },
+  "/expertise/enquiry-checkout": {
+    "title": "Enquiry checkout | Future Tribes",
+    "description": "Review marketplace listings and send a quote or viewing enquiry."
+  },
+  "/expertise/equipment-hire": {
+    "title": "Equipment Hire Marketplace | Future Tribes",
+    "description": "Browse sample dozers, excavators, cranes and engineering equipment available for hire."
+  },
+  "/expertise/infrastructure": {
+    "title": "Infrastructure | Future Tribes",
+    "description": "Infrastructure planning and delivery support connecting sites, systems and communities."
+  },
+  "/expertise/listing-details": {
+    "title": "Listing details | Future Tribes",
+    "description": "Review listing information and prepare an enquiry with Future Tribes."
+  },
+  "/expertise/marine-coastal": {
+    "title": "Marine & Coastal | Future Tribes",
+    "description": "Marine and coastal expertise for dredging, reclamation, shoreline works and waterway access."
+  },
+  "/expertise/project-delivery": {
+    "title": "Project Delivery | Future Tribes",
+    "description": "Project delivery support to assess, plan, source and coordinate complex work."
+  },
+  "/expertise/real-estate": {
+    "title": "Real Estate Marketplace | Future Tribes",
+    "description": "Explore sample property listings for rent and sale from Future Tribes."
+  },
+  "/how-it-works/hiring/confirm-scope": {
+    "title": "Confirm scope and contract | Future Tribes",
+    "description": "Confirm project scope, schedule and contract terms before work begins."
+  },
+  "/how-it-works/hiring/post-requirement": {
+    "title": "Post a requirement | Future Tribes",
+    "description": "Learn how to describe an equipment, freelance or contractor requirement to Future Tribes."
+  },
+  "/how-it-works/hiring/review-options": {
+    "title": "Review options and proposals | Future Tribes",
+    "description": "A practical guide to reviewing equipment availability, provider experience and project proposals."
+  },
+  "/how-it-works/work/agree-contract": {
+    "title": "Agree work with a client | Future Tribes",
+    "description": "How workers and clients align scope, schedule and contract terms before starting project work."
+  },
+  "/how-it-works/work/create-profile": {
+    "title": "Show what you offer | Future Tribes",
+    "description": "Learn how workers, freelancers, equipment owners and contractors can present their services."
+  },
+  "/how-it-works/work/find-opportunities": {
+    "title": "Explore jobs and contracts | Future Tribes",
+    "description": "Guide for freelancers, equipment owners and contractors exploring relevant jobs and project opportunities."
+  },
+  "/opportunities": {
+    "title": "Available Work | Future Tribes",
+    "description": "Browse sample project work posted by hirers across Future Tribes sectors."
+  },
+  "/": {
+    "title": "Future Tribes International Limited",
+    "description": "Future Tribes International Limited delivers marine, construction and development projects from concept through to completion."
+  },
+  "/projects": {
+    "title": "Projects & Sectors | Future Tribes",
+    "description": "Explore the marine, construction, property and infrastructure project areas supported by Future Tribes International Limited."
+  }
+}

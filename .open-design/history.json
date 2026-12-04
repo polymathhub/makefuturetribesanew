@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "entryPath": ".open-design/future-tribes-role-dashboards/investor.html",
+      "title": "Investor Dashboard",
+      "skillId": "od:prototype:dashboard",
+      "designSystemId": "user:future-tribes",
+      "collectionId": "future-tribes-role-dashboards",
+      "date": "2026-12-01T17:34:47.188Z",
+      "signature": {
+        "bodyFont": "Bricolage Grotesque",
+        "hero": "split"
+      }
+    }
+  ]
+}

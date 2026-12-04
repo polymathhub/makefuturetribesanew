@@ -1,0 +1,380 @@
+{
+  "entryPath": ".open-design/future-tribes-role-dashboards/investor.html",
+  "id": "2026-12-01T17-35-39",
+  "createdAt": "2026-12-01T17:35:39.664Z",
+  "mode": "page",
+  "errors": 11,
+  "warnings": 59,
+  "findings": [
+    {
+      "severity": "warning",
+      "check": "sample-data-thin",
+      "message": "The table has 4 rows. Real tables are longer: bind it to the data file with data-od-repeat and at least 12 rows, one with a very long value."
+    },
+    {
+      "severity": "error",
+      "check": "overflow",
+      "message": "span.sr-only \"Overview\" is clipped by its container span.sr-only — the text is longer than its box."
+    },
+    {
+      "severity": "warning",
+      "check": "contrast",
+      "message": "span.sr-only \"Overview\" has a contrast ratio of 2.7:1 against its background (needs 4.5:1 for body text)."
+    },
+    {
+      "severity": "error",
+      "check": "overflow",
+      "message": "span.sr-only \"Portfolio\" is clipped by its container span.sr-only — the text is longer than its box."
+    },
+    {
+      "severity": "error",
+      "check": "overflow",
+      "message": "span.sr-only \"Projects\" is clipped by its container span.sr-only — the text is longer than its box."
+    },
+    {
+      "severity": "error",
+      "check": "overflow",
+      "message": "span.sr-only \"Opportunities\" is clipped by its container span.sr-only — the text is longer than its box."
+    },
+    {
+      "severity": "error",
+      "check": "overflow",
+      "message": "span.sr-only \"Profile\" is clipped by its container span.sr-only — the text is longer than its box."
+    },
+    {
+      "severity": "error",
+      "check": "overflow",
+      "message": "span.sr-only \"Search projects\" is clipped by its container span.sr-only — the text is longer than its box."
+    },
+    {
+      "severity": "warning",
+      "check": "contrast",
+      "message": "a.action-link \"Explore projects\" has a contrast ratio of 2.7:1 against its background (needs 4.5:1 for body text)."
+    },
+    {
+      "severity": "warning",
+      "check": "overlap",
+      "message": "a \"Investor dashboard\" overlaps span.meta \"Illustrative · NGN\"."
+    },
+    {
+      "severity": "error",
+      "check": "overflow",
+      "message": "th \"Project\" is clipped by its container thead — the text is longer than its box."
+    },
+    {
+      "severity": "error",
+      "check": "overflow",
+      "message": "th \"Sector\" is clipped by its container thead — the text is longer than its box."
+    },
+    {
+      "severity": "error",
+      "check": "overflow",
+      "message": "th \"Status\" is clipped by its container thead — the text is longer than its box."
+    },
+    {
+      "severity": "error",
+      "check": "overflow",
+      "message": "th \"Commitment\" is clipped by its container thead — the text is longer than its box."
+    },
+    {
+      "severity": "warning",
+      "check": "overlap",
+      "message": "th \"Project\" overlaps span.project-name \"Coastal reclamation phase\"."
+    },
+    {
+      "severity": "warning",
+      "check": "overlap",
+      "message": "th \"Sector\" overlaps span.project-name \"Coastal reclamation phase\"."
+    },
+    {
+      "severity": "warning",
+      "check": "overlap",
+      "message": "th \"Status\" overlaps span.project-name \"Coastal reclamation phase\"."
+    },
+    {
+      "severity": "warning",
+      "check": "overlap",
+      "message": "th \"Commitment\" overlaps span.project-name \"Coastal reclamation phase\"."
+    },
+    {
+      "severity": "warning",
+      "check": "overlap",
+      "message": "a \"Hirer dashboard\" overlaps span.trend \"+6.8% this year\"."
+    },
+    {
+      "severity": "error",
+      "check": "overflow",
+      "message": "th \"Commitment\" is clipped by its container article.activity-card — the text is longer than its box."
+    },
+    {
+      "severity": "warning",
+      "check": "state-missing",
+      "message": "table shows only its populated table. Add a sibling <section data-od-state=\"empty\" hidden> (what will be here, why it's empty, the first action) or data-od-state=\"loading\" (a skeleton shaped like the rows)."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): span.sr-only \"Overview Overview Overview\" is clipped by its container span.sr-only — the text is longer than its box. Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): span.sr-only \"Portfolio Portfolio Portfolio\" is clipped by its container span.sr-only — the text is longer than its box. Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): span.sr-only \"Projects Projects Projects\" is clipped by its container span.sr-only — the text is longer than its box. Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): span.sr-only \"Opportunities Opportunities Opportuniti…\" is clipped by its container span.sr-only — the text is longer than its box. Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): span.sr-only \"Profile Profile Profile\" is clipped by its container span.sr-only — the text is longer than its box. Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): span.sr-only \"Search projects Search projects Search\" is clipped by its container span.sr-only — the text is longer than its box. Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): th \"Commitment Commitment Commitment\" is clipped by its container article.activity-card — the text is longer than its box. Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): td \"Wolfeschlegelsteinhausenbergerdorff-Int…\" is clipped by its container article.activity-card — the text is longer than its box. Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): span.sr-only \"Portfolio Portfolio Portfolio\" overlaps p.portfolio-value \"₦48.6M ₦48.6M ₦48.6M\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): span.sr-only \"Projects Projects Projects\" overlaps p.portfolio-value \"₦48.6M ₦48.6M ₦48.6M\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): span.sr-only \"Profile Profile Profile\" overlaps span.project-name \"Urban access improvement Urban access i…\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): a \"Freelancer dashboard Freelancer dashboa…\" overlaps p.metric-name \"Distributions Distributions Distributio…\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): a \"Freelancer dashboard Freelancer dashboa…\" overlaps p.metric-number \"₦3.8M ₦3.8M ₦3.8M\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): a \"Hirer dashboard Hirer dashboard Hirer d…\" overlaps p.metric-note \"Illustrative year to date Illustrative …\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): th \"Commitment Commitment Commitment\" overlaps h2 \"Explore projects built for the long ter…\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): td \"Wolfeschlegelsteinhausenbergerdorff-Int…\" overlaps h2 \"Explore projects built for the long ter…\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): …and 4 more overflow error(s) like the above. Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): …and 1 more overlap warning(s) like the above. Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-truncation",
+      "message": "span.sr-only \"Search projects Search projects Search\" cuts long text off with no way to read the rest. Put the full value in a title attribute, or link to where it can be read in full."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): span.trend \"+6.8% this year +6.8% this year +6.8% t…\" is clipped by its container article.portfolio-card — the text is longer than its box. Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): th \"Wolfeschlegelsteinhausenbergerdorff-Int…\" is clipped by its container thead — the text is longer than its box. Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): th \"Sector Sector Sector\" is clipped by its container thead — the text is longer than its box. Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): th \"Status Status Status\" is clipped by its container thead — the text is longer than its box. Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): span.sr-only \"Overview Overview Overview\" overlaps span.sr-only \"Portfolio Portfolio Portfolio\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): span.sr-only \"Overview Overview Overview\" overlaps span.sr-only \"Projects Projects Projects\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): span.sr-only \"Portfolio Portfolio Portfolio\" overlaps span.sr-only \"Projects Projects Projects\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): span.sr-only \"Projects Projects Projects\" overlaps span.sr-only \"Opportunities Opportunities Opportuniti…\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): p \"Your investment portfolio at a glance Y…\" overlaps a \"Investor dashboard Investor dashboard I…\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): a \"Freelancer dashboard Freelancer dashboa…\" overlaps span.meta \"Illustrative · NGN Illustrative · NGN I…\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): th \"Wolfeschlegelsteinhausenbergerdorff-Int…\" overlaps span.project-name \"Wolfeschlegelsteinhausenbergerdorff-Int…\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): td \"Wolfeschlegelsteinhausenbergerdorff-Int…\" overlaps span.status \"Review needed Review needed Review\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): …and 2 more overflow error(s) like the above. Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): th \"Status Status Status\" is clipped by its container article.activity-card — the text is longer than its box. Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): span.sr-only \"Overview Overview Overview\" overlaps h2 \"Portfolio Portfolio Portfolio\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): span.sr-only \"Profile Profile Profile\" overlaps p.data-note \"A sample view of recent projects and re…\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): th \"Status Status Status\" overlaps h2 \"Explore projects built for the long ter…\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): span.status \"On track On track On\" overlaps h2 \"Explore projects built for the long ter…\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): span.status \"Review needed Review needed Review\" overlaps p \"Review Future Tribes project focus area…\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): span.status \"In delivery In delivery In delivery\" overlaps a.action-link \"Explore projects Explore projects Explo…\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): …and 8 more overflow error(s) like the above. Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): th \"Sector Sector Sector\" is clipped by its container article.activity-card — the text is longer than its box. Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): span.sr-only \"Projects Projects Projects\" overlaps p.portfolio-label \"Portfolio value Portfolio value Portfol…\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): span.sr-only \"Profile Profile Profile\" overlaps span.project-name \"Commercial development Commercial devel…\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): a \"Investor dashboard Investor dashboard I…\" overlaps span.meta \"Illustrative · NGN Illustrative · NGN I…\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): a \"Freelancer dashboard Freelancer dashboa…\" overlaps span.trend \"+6.8% this year +6.8% this year +6.8% t…\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): td \"Property Property Property\" overlaps p \"Review Future Tribes project focus area…\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): span.status \"Wolfeschlegelsteinhausenbergerdorff-Int…\" overlaps p \"Review Future Tribes project focus area…\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): td \"Wolfeschlegelsteinhausenbergerdorff-Int…\" overlaps p \"Review Future Tribes project focus area…\". Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    },
+    {
+      "severity": "warning",
+      "check": "stress-overflow",
+      "message": "With long content (names 2.5 times longer, a 60-character word, 9,999,999): …and 13 more overflow error(s) like the above. Let it wrap (overflow-wrap: anywhere), truncate it with the full value in a title, or give it more room."
+    }
+  ],
+  "images": [
+    {
+      "label": "desktop",
+      "file": "01-desktop.jpg",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "label": "mobile 1/2",
+      "file": "02-mobile-1-2.jpg",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "label": "tablet-1024",
+      "file": "03-tablet-1024.jpg",
+      "width": 1024,
+      "height": 768
+    }
+  ]
+}

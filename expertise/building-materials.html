@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse sample building materials and connect with suppliers for project requirements.">
+  <title>Building Materials Marketplace | Future Tribes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="marketplace.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="wrap site-nav">
+    <a class="brand" href="../index.html" aria-label="Future Tribes home"><img src="../assets/future-tribes-logo-reference.png" alt="Future Tribes International Limited"></a>
+    <nav class="nav-links" aria-label="Main navigation"><a href="../about.html">About</a><a href="../index.html#services" aria-current="page">Expertise</a><a href="../projects.html">Projects</a><a href="../index.html#partners">Partners</a></nav>
+    <div class="nav-actions"><a href="../account.html?mode=login">Log in</a><a class="nav-cta" href="../account.html">Join the network </a></div>
+  </div></header>
+  <main class="market-page" data-marketplace>
+    <section class="market-discovery">
+      <div class="wrap">
+        <div class="market-topline"><strong>FUTURE TRIBES <span aria-hidden="true">/</span> BUILDING MATERIALS</strong><span>Source essential materials for your project</span></div>
+        <div class="market-feature-layout">
+          <aside class="market-rail" aria-label="Featured materials categories"><h2>Browse materials</h2><div class="market-rail-list">
+            <a class="market-rail-item" href="#listings"><img src="https://images.unsplash.com/photo-1773394089934-3e29f2a3d6a9?auto=format&amp;fit=crop&amp;w=240&amp;q=80" alt="" loading="lazy"><div><span>Concrete</span><strong>Cement &amp; binders</strong></div></a>
+            <a class="market-rail-item" href="#listings"><img src="https://images.unsplash.com/photo-1580810734898-5e1753f23337?auto=format&amp;fit=crop&amp;w=240&amp;q=80" alt="" loading="lazy"><div><span>Steel</span><strong>Rebar &amp; reinforcement</strong></div></a>
+            <a class="market-rail-item" href="#listings"><img src="https://images.unsplash.com/photo-1785791516517-aae4ca2fcfcb?auto=format&amp;fit=crop&amp;w=240&amp;q=80" alt="" loading="lazy"><div><span>Aggregates</span><strong>Sand, stone &amp; fill</strong></div></a>
+            <a class="market-rail-item" href="#listings"><img src="https://images.unsplash.com/photo-1775049525334-6a797b803823?auto=format&amp;fit=crop&amp;w=240&amp;q=80" alt="" loading="lazy"><div><span>Masonry</span><strong>Blocks &amp; brickwork</strong></div></a>
+          </div></aside>
+          <article class="market-spotlight">
+            <img src="https://images.unsplash.com/photo-1785791516517-aae4ca2fcfcb?auto=format&amp;fit=crop&amp;w=1600&amp;q=85" alt="Sand and gravel stockpiles ready for construction supply">
+            <div class="market-spotlight-copy"><div class="market-tags"><span>Materials marketplace</span><span>Concrete · Steel · Aggregates</span></div><h1>Source the materials that keep work moving.</h1><p>Explore sample supplier categories, compare the basics and request a quote aligned to your project quantity and delivery needs.</p><a class="button button--orange" href="#listings">Browse materials </a></div>
+            <nav class="market-categories" aria-label="Material categories"><a href="#listings" data-listing-filter="all"><span>01</span> All materials</a><a href="#listings" data-listing-filter="concrete"><span>02</span> Cement &amp; concrete</a><a href="#listings" data-listing-filter="steel"><span>03</span> Steel &amp; reinforcement</a><a href="#listings" data-listing-filter="aggregates"><span>04</span> Aggregates &amp; masonry</a></nav>
+          </article>
+        </div>
+      </div>
+    </section>
+    <nav class="sector-nav" aria-label="Explore expertise"><div class="wrap">
+      <a href="marine-coastal.html">Marine &amp; Coastal</a><a href="construction.html">Construction</a><a href="real-estate.html">Real Estate</a><a href="building-materials.html" aria-current="page">Building Materials</a><a href="engineering.html">Engineering</a><a href="equipment-hire.html">Equipment Hire</a><a href="infrastructure.html">Infrastructure</a><a href="project-delivery.html">Project Delivery</a>
+    </div></nav>
+    <section class="section market-listings" id="listings"><div class="wrap">
+      <div class="marketplace-intro"><div><p class="eyebrow eyebrow--dark">Building materials marketplace</p><h2>Find the right supply for your scope.</h2></div><p>Browse product groups and make a supplier enquiry with your specification, quantity and delivery location.</p></div>
+      <p class="sample-notice"><span><strong>Marketplace preview:</strong> the example product listings show the proposed browsing experience. Suppliers, stock, specifications and prices are not live.</span></p>
+      <div class="listing-tools"><div class="filter-list" aria-label="Filter building materials">
+        <button class="filter-chip" type="button" data-listing-filter="all" aria-pressed="true">All materials</button><button class="filter-chip" type="button" data-listing-filter="concrete" aria-pressed="false">Cement &amp; concrete</button><button class="filter-chip" type="button" data-listing-filter="steel" aria-pressed="false">Steel &amp; reinforcement</button><button class="filter-chip" type="button" data-listing-filter="aggregates" aria-pressed="false">Aggregates &amp; masonry</button>
+      </div><label class="listing-search"><span aria-hidden="true">��</span><input type="search" data-listing-search placeholder="Search materials" aria-label="Search building materials"></label></div>
+      <p class="results-line" data-results-count aria-live="polite">4 sample listings</p>
+      <div class="listing-grid">
+        <article class="listing-card" data-category="concrete" data-listing-id="cement"><div class="listing-image"><img src="https://images.unsplash.com/photo-1773394089934-3e29f2a3d6a9?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Bagged cement ready for a construction project" loading="lazy"><span class="listing-badge">Cement &amp; concrete</span><span class="listing-brand" aria-label="Future Tribes">FT</span></div><div class="listing-body"><h3>General-purpose cement</h3><p class="listing-type">Illustrative supplier · Lagos</p><p class="listing-summary">Bagged supply for project quantities, with delivery options confirmed by quote.</p><div class="listing-footer"><strong>Quote on request</strong><a class="listing-detail-link" href="listing-details.html?item=cement">View details </a></div></div></article>
+        <article class="listing-card" data-category="steel" data-listing-id="rebar"><div class="listing-image"><img src="https://images.unsplash.com/photo-1580810734898-5e1753f23337?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Steel reinforcement bars and mesh" loading="lazy"><span class="listing-badge">Steel &amp; reinforcement</span><span class="listing-brand" aria-label="Future Tribes">FT</span></div><div class="listing-body"><h3>Reinforcing steel bar</h3><p class="listing-type">Illustrative supplier · Lagos</p><p class="listing-summary">Multiple sizes listed, with cut-and-bend requirements handled by enquiry.</p><div class="listing-footer"><strong>Quote on request</strong><a class="listing-detail-link" href="listing-details.html?item=rebar">View details </a></div></div></article>
+        <article class="listing-card" data-category="aggregates" data-listing-id="aggregates"><div class="listing-image"><img src="https://images.unsplash.com/photo-1785791516517-aae4ca2fcfcb?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Sand and gravel stockpiles for construction" loading="lazy"><span class="listing-badge">Aggregates &amp; fill</span><span class="listing-brand" aria-label="Future Tribes">FT</span></div><div class="listing-body"><h3>Sand, stone &amp; fill supply</h3><p class="listing-type">Illustrative supplier · Lagos</p><p class="listing-summary">Specify material type, project quantity and delivery location for a supplier quote.</p><div class="listing-footer"><strong>Quote on request</strong><a class="listing-detail-link" href="listing-details.html?item=aggregates">View details </a></div></div></article>
+        <article class="listing-card" data-category="aggregates" data-listing-id="masonry-blocks"><div class="listing-image"><img src="https://images.unsplash.com/photo-1775049525334-6a797b803823?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Concrete blocks and masonry materials" loading="lazy"><span class="listing-badge">Masonry &amp; blocks</span><span class="listing-brand" aria-label="Future Tribes">FT</span></div><div class="listing-body"><h3>Concrete blocks &amp; masonry</h3><p class="listing-type">Illustrative supplier · Lagos</p><p class="listing-summary">Block types and bulk-order requirements confirmed with the supplier.</p><div class="listing-footer"><strong>Quote on request</strong><a class="listing-detail-link" href="listing-details.html?item=masonry-blocks">View details </a></div></div></article>
+      </div>
+      <p class="no-results" hidden>No sample materials match your search. Try another term or choose a different filter.</p>
+    </div></section>
+    <section class="section section--soft"><div class="wrap cta-band"><div><h2>Need materials for an upcoming project?</h2><p>Share the product, specification, quantity and delivery details you need to source.</p></div><a class="button button--orange" href="../account.html">Join the network </a></div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-row"><span>© Future Tribes International Limited</span><a href="../index.html#services">All expertise </a></div></footer>
+</body>
+</html>

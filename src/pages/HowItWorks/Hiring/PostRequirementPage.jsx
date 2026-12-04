@@ -1,0 +1,8 @@
+
+export default function HowItWorksHiringPostRequirementPage() {
+  return (
+    <>
+      <main> <section className="page-hero"><div className="wrap"><p className="eyebrow">For hiring · Step 1</p><h1>Post your requirement.</h1><p className="intro">Start with a clear brief. Whether you need machinery, a freelance specialist or a contractor for a larger project, the right context helps us understand what you are looking for.</p></div></section> <section className="detail-section"><div className="wrap content-grid"><div className="steps"> <article className="step"><span className="step-number">01</span><div><h2>Choose the kind of support</h2><p>Tell us whether your request is for equipment or machinery, a defined freelance service, or a contractor-led project.</p></div></article> <article className="step"><span className="step-number">02</span><div><h2>Describe the work and location</h2><p>Include the project context, site or service location, expected timing, required capabilities and any known constraints.</p></div></article> <article className="step"><span className="step-number">03</span><div><h2>Share how to reach you</h2><p>Provide a contact name and preferred details so the team can follow up, clarify the brief and discuss suitable next steps.</p></div></article> </div><aside className="side-promo"><div className="side-card"><h2>A useful brief starts here</h2><p>Be specific about the outcome you need, but it is fine if some details are still being worked out. The team can help clarify the scope with you.</p></div><a className="cta" href="mailto:ft2020inc@gmail.com?subject=Project%20or%20equipment%20requirement">Discuss a requirement </a></aside></div></section> </main>
+    </>
+  );
+}

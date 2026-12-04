@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore sample property listings for rent and sale from Future Tribes.">
+  <title>Real Estate Marketplace | Future Tribes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="marketplace.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="wrap site-nav">
+    <a class="brand" href="../index.html" aria-label="Future Tribes home"><img src="../assets/future-tribes-logo-reference.png" alt="Future Tribes International Limited"></a>
+    <nav class="nav-links" aria-label="Main navigation"><a href="../about.html">About</a><a href="../index.html#services" aria-current="page">Expertise</a><a href="../projects.html">Projects</a><a href="../index.html#partners">Partners</a></nav>
+    <div class="nav-actions"><a href="../account.html?mode=login">Log in</a><a class="nav-cta" href="../account.html">Join the network </a></div>
+  </div></header>
+  <main class="market-page" data-marketplace>
+    <section class="market-discovery">
+      <div class="wrap">
+        <div class="market-topline"><strong>FUTURE TRIBES <span aria-hidden="true">/</span> PROPERTY</strong><span>Explore places to live, work and grow</span></div>
+        <div class="market-feature-layout">
+          <aside class="market-rail" aria-label="Featured property categories"><h2>Explore property</h2><div class="market-rail-list">
+            <a class="market-rail-item" href="#listings"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;fit=crop&amp;w=240&amp;q=80" alt="" loading="lazy"><div><span>For rent</span><strong>Homes &amp; apartments</strong></div></a>
+            <a class="market-rail-item" href="#listings"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=240&amp;q=80" alt="" loading="lazy"><div><span>For rent</span><strong>Office &amp; commercial</strong></div></a>
+            <a class="market-rail-item" href="#listings"><img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&amp;fit=crop&amp;w=240&amp;q=80" alt="" loading="lazy"><div><span>For sale</span><strong>Development opportunities</strong></div></a>
+            <a class="market-rail-item" href="#listings"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&amp;fit=crop&amp;w=240&amp;q=80" alt="" loading="lazy"><div><span>Browse all</span><strong>See sample listings</strong></div></a>
+          </div></aside>
+          <article class="market-spotlight">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;fit=crop&amp;w=1600&amp;q=85" alt="Modern residential property with a landscaped outdoor space">
+            <div class="market-spotlight-copy"><div class="market-tags"><span>Property marketplace</span><span>Rent · Sale · Commercial</span></div><h1>Find a place for what comes next.</h1><p>Browse homes, workspaces and development opportunities with a clearer view of each property�s key details.</p><a class="button button--orange" href="#listings">Explore properties </a></div>
+            <nav class="market-categories" aria-label="Property categories"><a href="#listings" data-listing-filter="all"><span>01</span> All properties</a><a href="#listings" data-listing-filter="rent"><span>02</span> For rent</a><a href="#listings" data-listing-filter="sale"><span>03</span> For sale</a><a href="#listings" data-listing-filter="commercial"><span>04</span> Commercial</a></nav>
+          </article>
+        </div>
+      </div>
+    </section>
+    <nav class="sector-nav" aria-label="Explore expertise"><div class="wrap">
+      <a href="marine-coastal.html">Marine &amp; Coastal</a><a href="construction.html">Construction</a><a href="real-estate.html" aria-current="page">Real Estate</a><a href="building-materials.html">Building Materials</a><a href="engineering.html">Engineering</a><a href="equipment-hire.html">Equipment Hire</a><a href="infrastructure.html">Infrastructure</a><a href="project-delivery.html">Project Delivery</a>
+    </div></nav>
+    <section class="section market-listings" id="listings"><div class="wrap">
+      <div class="marketplace-intro"><div><p class="eyebrow eyebrow--dark">Property marketplace</p><h2>Places to live, work and invest.</h2></div><p>Use the filters to explore the sample listings. Ask for details to discuss availability and terms.</p></div>
+      <p class="sample-notice"><span><strong>Marketplace preview:</strong> these example listings demonstrate the browsing experience. They are not live properties, availability or asking prices.</span></p>
+      <div class="listing-tools"><div class="filter-list" aria-label="Filter properties">
+        <button class="filter-chip" type="button" data-listing-filter="all" aria-pressed="true">All properties</button><button class="filter-chip" type="button" data-listing-filter="rent" aria-pressed="false">For rent</button><button class="filter-chip" type="button" data-listing-filter="sale" aria-pressed="false">For sale</button><button class="filter-chip" type="button" data-listing-filter="commercial" aria-pressed="false">Commercial</button>
+      </div><label class="listing-search"><span aria-hidden="true">��</span><input type="search" data-listing-search placeholder="Search properties" aria-label="Search properties"></label></div>
+      <p class="results-line" data-results-count aria-live="polite">4 sample listings</p>
+      <div class="listing-grid">
+        <article class="listing-card" data-category="rent" data-listing-id="family-home"><div class="listing-image"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Contemporary home with landscaped grounds" loading="lazy"><span class="listing-badge">Residential rental</span><span class="listing-brand" aria-label="Future Tribes">FT</span></div><div class="listing-body"><h3>Modern family residence</h3><p class="listing-type">Illustrative location · Lagos</p><p class="listing-summary">Three-bedroom home with a furnished option and parking noted; terms to confirm.</p><div class="listing-footer"><strong>Terms on enquiry</strong><a class="listing-detail-link" href="listing-details.html?item=family-home">View details </a></div></div></article>
+        <article class="listing-card" data-category="rent" data-listing-id="city-apartment"><div class="listing-image"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Bright apartment interior with a contemporary finish" loading="lazy"><span class="listing-badge">Residential rental</span><span class="listing-brand" aria-label="Future Tribes">FT</span></div><div class="listing-body"><h3>City apartment</h3><p class="listing-type">Illustrative location · Lagos</p><p class="listing-summary">Two-bedroom city apartment with secure access listed; availability to confirm.</p><div class="listing-footer"><strong>Terms on enquiry</strong><a class="listing-detail-link" href="listing-details.html?item=city-apartment">View details </a></div></div></article>
+        <article class="listing-card" data-category="commercial" data-listing-id="office-workspace"><div class="listing-image"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Flexible modern office interior" loading="lazy"><span class="listing-badge">Commercial rental</span><span class="listing-brand" aria-label="Future Tribes">FT</span></div><div class="listing-body"><h3>Flexible office workspace</h3><p class="listing-type">Illustrative location · Lagos</p><p class="listing-summary">Open-plan workspace with meeting rooms noted, suited to an office enquiry.</p><div class="listing-footer"><strong>Terms on enquiry</strong><a class="listing-detail-link" href="listing-details.html?item=office-workspace">View details </a></div></div></article>
+        <article class="listing-card" data-category="sale" data-listing-id="development-site"><div class="listing-image"><img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Contemporary urban development and architecture" loading="lazy"><span class="listing-badge">Development opportunity</span><span class="listing-brand" aria-label="Future Tribes">FT</span></div><div class="listing-body"><h3>Urban development opportunity</h3><p class="listing-type">Illustrative location · Lagos</p><p class="listing-summary">Development-use property listing; site information and sale terms are available on enquiry.</p><div class="listing-footer"><strong>Terms on enquiry</strong><a class="listing-detail-link" href="listing-details.html?item=development-site">View details </a></div></div></article>
+      </div>
+      <p class="no-results" hidden>No sample properties match your search. Try another term or choose a different filter.</p>
+    </div></section>
+    <section class="section section--soft"><div class="wrap cta-band"><div><h2>Have a property to list or a brief to fill?</h2><p>Join the Future Tribes network to discuss a property requirement or share an opportunity.</p></div><a class="button button--orange" href="../account.html">Join the network </a></div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-row"><span>© Future Tribes International Limited</span><a href="../index.html#services">All expertise </a></div></footer>
+</body>
+</html>

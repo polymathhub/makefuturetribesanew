@@ -1,0 +1,35 @@
+import { lazy } from "react";
+
+const pageRoutes = [
+  { path: "/about", Component: lazy(() => import("./pages/AboutPage")) },
+  { path: "/account", Component: lazy(() => import("./pages/AccountPage")) },
+  { path: "/dashboard/freelancer", Component: lazy(() => import("./pages/FreelancerOverviewPage")) },
+  { path: "/freelancer/earnings", Component: lazy(() => import("./pages/FreelancerEarningsPage")) },
+  { path: "/dashboard/hirer", Component: lazy(() => import("./pages/DashboardPage")) },
+  { path: "/dashboard/investor", Component: lazy(() => import("./pages/DashboardPage")) },
+  { path: "/profile", Component: lazy(() => import("./pages/ProfilePage")) },
+  { path: "/requirements/new", Component: lazy(() => import("./pages/RequirementPage")) },
+  { path: "/freelancer/proposals", Component: lazy(() => import("./pages/ProposalsPage")) },
+  { path: "/hirer/proposals", Component: lazy(() => import("./pages/ProposalsPage")) },
+  { path: "/expertise/building-materials", Component: lazy(() => import("./pages/Expertise/BuildingMaterialsPage")) },
+  { path: "/expertise/construction", Component: lazy(() => import("./pages/Expertise/ConstructionPage")) },
+  { path: "/expertise/engineering", Component: lazy(() => import("./pages/Expertise/EngineeringPage")) },
+  { path: "/expertise/enquiry-checkout", Component: lazy(() => import("./pages/Expertise/EnquiryCheckoutPage")) },
+  { path: "/expertise/equipment-hire", Component: lazy(() => import("./pages/Expertise/EquipmentHirePage")) },
+  { path: "/expertise/infrastructure", Component: lazy(() => import("./pages/Expertise/InfrastructurePage")) },
+  { path: "/expertise/listing-details", Component: lazy(() => import("./pages/Expertise/ListingDetailsPage")) },
+  { path: "/expertise/marine-coastal", Component: lazy(() => import("./pages/Expertise/MarineCoastalPage")) },
+  { path: "/expertise/project-delivery", Component: lazy(() => import("./pages/Expertise/ProjectDeliveryPage")) },
+  { path: "/expertise/real-estate", Component: lazy(() => import("./pages/Expertise/RealEstatePage")) },
+  { path: "/how-it-works/hiring/confirm-scope", Component: lazy(() => import("./pages/HowItWorks/Hiring/ConfirmScopePage")) },
+  { path: "/how-it-works/hiring/post-requirement", Component: lazy(() => import("./pages/HowItWorks/Hiring/PostRequirementPage")) },
+  { path: "/how-it-works/hiring/review-options", Component: lazy(() => import("./pages/HowItWorks/Hiring/ReviewOptionsPage")) },
+  { path: "/how-it-works/work/agree-contract", Component: lazy(() => import("./pages/HowItWorks/Work/AgreeContractPage")) },
+  { path: "/how-it-works/work/create-profile", Component: lazy(() => import("./pages/HowItWorks/Work/CreateProfilePage")) },
+  { path: "/how-it-works/work/find-opportunities", Component: lazy(() => import("./pages/HowItWorks/Work/FindOpportunitiesPage")) },
+  { path: "/opportunities", Component: lazy(() => import("./pages/OpportunitiesPage")) },
+  { path: "/", Component: lazy(() => import("./pages/HomePage")) },
+  { path: "/projects", Component: lazy(() => import("./pages/ProjectsPage")) },
+];
+
+export default pageRoutes;

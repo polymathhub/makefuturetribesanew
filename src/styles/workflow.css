@@ -1,0 +1,41 @@
+body.workflow-page{font-family:"Bricolage Grotesque","Segoe UI",sans-serif;color:#111315;background:#fff;font-synthesis:none;text-rendering:optimizeLegibility;--orange:#f47c20;--ink:#111315;--muted:#58636b;--line:#e3e7e8}
+body.workflow-page *{box-sizing:border-box}
+body.workflow-page{margin:0}
+body.workflow-page a{color:inherit;text-decoration:none}
+body.workflow-page .wrap{width:min(1120px,calc(100% - 40px));margin:0 auto}
+body.workflow-page .site-header{position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line);background:#fff}
+body.workflow-page .site-nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+body.workflow-page .brand{flex:0 0 170px}
+body.workflow-page .brand img{display:block;width:170px;height:70px;object-fit:contain}
+body.workflow-page .nav-links{display:flex;flex:1 1 auto;min-width:0;align-items:center;justify-content:center;gap:clamp(14px,2vw,24px);font-size:.9rem;font-weight:600}
+body.workflow-page .nav-links a:hover,body.workflow-page .back-link:hover{color:var(--ink)}
+body.workflow-page .nav-account-actions{display:flex;flex:0 0 auto;align-items:center;gap:16px;white-space:nowrap}
+body.workflow-page .nav-account-login{font-size:.9rem;font-weight:650}
+body.workflow-page .nav-account-signup{min-width:0;display:inline-flex;align-items:center;justify-content:center;padding:9px 15px;border-radius:999px;background:#111315;color:#fff;font-size:.82rem;font-weight:700}
+body.workflow-page .nav-account-signup:hover{background:#2b3034}
+body.workflow-page .page-hero{padding:78px 0 58px;border-bottom:1px solid var(--line)}
+body.workflow-page .eyebrow{margin:0 0 14px;color:var(--orange);font-size:.76rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+body.workflow-page h1{max-width:850px;margin:0;color:var(--ink);font-size:clamp(2.7rem,7vw,5.5rem);font-weight:750;line-height:.98;letter-spacing:-.065em}
+body.workflow-page .intro{max-width:730px;margin:22px 0 0;color:var(--muted);font-size:clamp(1.05rem,2vw,1.3rem);line-height:1.55}
+body.workflow-page .detail-section{padding:54px 0 80px}
+body.workflow-page .content-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(270px,.8fr);align-items:start;gap:28px}
+body.workflow-page .steps{display:grid;gap:14px}
+body.workflow-page .step{display:grid;grid-template-columns:52px 1fr;gap:18px;padding:23px;border:1px solid var(--line);border-radius:18px;background:#fff}
+body.workflow-page .step-number{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#f1f1f1;color:var(--ink);font-size:.9rem;font-weight:800}
+body.workflow-page .step h2{margin:2px 0 8px;font-size:1.22rem;letter-spacing:-.025em}
+body.workflow-page .step p{margin:0;color:var(--muted);line-height:1.6}
+body.workflow-page .checklist{margin:12px 0 0;padding-left:19px;color:var(--muted);line-height:1.75}
+body.workflow-page .side-promo{position:sticky;top:24px}
+body.workflow-page .side-card{padding:28px;border-radius:22px;background:#111315;color:#fff}
+body.workflow-page .side-card h2{margin:0 0 12px;font-size:1.45rem;letter-spacing:-.035em}
+body.workflow-page .side-card p{margin:0;color:#d0d5d8;line-height:1.6}
+body.workflow-page .side-promo .cta{display:inline-flex;align-items:center;gap:10px;margin-top:14px;padding:11px 18px;border-radius:999px;background:var(--orange);color:#fff;font-size:.82rem;font-weight:800;opacity:0;visibility:hidden;transform:translateY(-5px);transition:opacity .2s ease,transform .2s ease,visibility .2s}
+body.workflow-page .side-promo:hover .cta,body.workflow-page .side-promo:focus-within .cta{opacity:1;visibility:visible;transform:translateY(0)}
+body.workflow-page .side-promo .cta:hover{background:#ff9638}
+body.workflow-page .page-footer{padding:22px 0 34px;border-top:1px solid var(--line)}
+body.workflow-page .footer-links{display:flex;align-items:center;justify-content:space-between;gap:18px;color:var(--muted);font-size:.86rem}
+body.workflow-page .footer-links a{font-weight:700}
+@media(max-width:760px){body.workflow-page .site-nav{min-height:72px;gap:14px}body.workflow-page .brand{flex-basis:150px}body.workflow-page .brand img{width:150px;height:64px}body.workflow-page .nav-links{gap:14px;font-size:.8rem}body.workflow-page .nav-links a:nth-child(2){display:none}body.workflow-page .nav-account-actions{gap:12px}body.workflow-page .nav-account-signup{padding:8px 13px;font-size:.78rem}body.workflow-page .side-promo{position:static}body.workflow-page .side-promo .cta{opacity:1;visibility:visible;transform:none}body.workflow-page .page-hero{padding:58px 0 42px}body.workflow-page .content-grid{grid-template-columns:1fr}body.workflow-page .detail-section{padding:36px 0 56px}}
+@media(max-width:480px){body.workflow-page .wrap{width:min(100% - 32px,1120px)}body.workflow-page .brand{flex-basis:125px}body.workflow-page .brand img{width:125px;height:58px}body.workflow-page .site-nav{gap:10px}body.workflow-page .nav-links{gap:10px}body.workflow-page .nav-links a:first-child{display:none}body.workflow-page .nav-account-actions{gap:8px}body.workflow-page .nav-account-login,body.workflow-page .nav-account-signup{font-size:.76rem}body.workflow-page .nav-account-signup{padding:8px 11px}body.workflow-page .step{grid-template-columns:40px 1fr;gap:12px;padding:18px}body.workflow-page .step-number{width:38px;height:38px}body.workflow-page .footer-links{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){body.workflow-page .side-promo .cta{transition:none}}
+@media(hover:none){body.workflow-page .side-promo .cta{opacity:1;visibility:visible;transform:none}}

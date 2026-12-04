@@ -1,0 +1,8 @@
+
+export default function HowItWorksWorkAgreeContractPage() {
+  return (
+    <>
+      <main> <section className="page-hero"><div className="wrap"><p className="eyebrow">For finding work · Step 3</p><h1>Agree work with a client.</h1><p className="intro">Once a client is interested, align on the details together. A shared, written understanding helps both sides prepare and deliver with confidence.</p></div></section> <section className="detail-section"><div className="wrap content-grid"><div className="steps"> <article className="step"><span className="step-number">01</span><div><h2>Confirm the deliverables</h2><p>Agree what you will provide, the required quality or outcome, who is responsible for each task and what is outside the scope.</p></div></article> <article className="step"><span className="step-number">02</span><div><h2>Set schedule and working terms</h2><p>Confirm dates, milestones, site access, equipment or team needs, safety expectations, price and payment terms.</p></div></article> <article className="step"><span className="step-number">03</span><div><h2>Record the agreement before starting</h2><p>Ensure the contract or written confirmation reflects the final terms, and know who to contact if the work or schedule changes.</p></div></article> </div><aside className="side-promo"><div className="side-card"><h2>Start with shared expectations</h2><p>Do not mobilise or begin work until the scope, responsibilities and agreed terms are clear to everyone involved.</p></div><a className="cta" href="mailto:ft2020inc@gmail.com?subject=Discuss%20a%20work%20agreement">Talk to our team </a></aside></div></section> </main>
+    </>
+  );
+}

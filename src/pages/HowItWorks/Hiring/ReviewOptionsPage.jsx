@@ -1,0 +1,8 @@
+
+export default function HowItWorksHiringReviewOptionsPage() {
+  return (
+    <>
+      <main> <section className="page-hero"><div className="wrap"><p className="eyebrow">For hiring · Step 2</p><h1>Review options and proposals.</h1><p className="intro">Look beyond the headline. Compare each response against the needs, schedule and working conditions in your brief before deciding who to engage.</p></div></section> <section className="detail-section"><div className="wrap content-grid"><div className="steps"> <article className="step"><span className="step-number">01</span><div><h2>Check fit with your scope</h2><p>Review relevant experience, the proposed approach, equipment or people offered, service area and ability to meet your timing.</p></div></article> <article className="step"><span className="step-number">02</span><div><h2>Compare availability and terms</h2><p>Ask about dates, duration, inclusions, exclusions, pricing assumptions and any information the provider still needs.</p></div></article> <article className="step"><span className="step-number">03</span><div><h2>Clarify before shortlisting</h2><p>Raise questions, confirm credentials or references where relevant, and shortlist the option that best matches the project requirements.</p></div></article> </div><aside className="side-promo"><div className="side-card"><h2>Make a considered choice</h2><p>Use the same requirements to assess each response. Clear questions early can prevent mismatched expectations later.</p></div><a className="cta" href="mailto:ft2020inc@gmail.com?subject=Help%20reviewing%20provider%20options">Talk through your options </a></aside></div></section> </main>
+    </>
+  );
+}
